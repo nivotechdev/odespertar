@@ -4,7 +4,7 @@ import Image from 'next/image';
 const modules = [
   { title: 'Rotina de Sucesso', src: 'https://picsum.photos/seed/1/450/788', hint: 'success routine' },
   { title: 'Fora do Automático', src: '/images/module_fora_do_automatico.png', hint: 'man looking away mist' },
-  { title: 'Shape Lendário', src: 'https://picsum.photos/seed/3/450/788', hint: 'legendary body' },
+  { title: 'Shape Lendário', src: 'https://i.pinimg.com/736x/8f/40/92/8f409265aa0038a613f576f0a86ab19f.jpg', hint: 'legendary body' },
   { title: 'Autocontrole', src: 'https://picsum.photos/seed/4/450/788', hint: 'self control' },
   { title: 'Confiança', src: 'https://picsum.photos/seed/5/450/788', hint: 'confidence' },
   { title: 'Mente Blindada', src: 'https://picsum.photos/seed/6/450/788', hint: 'strong mind' },
