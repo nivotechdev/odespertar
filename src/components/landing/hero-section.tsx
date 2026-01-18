@@ -9,7 +9,7 @@ export function HeroSection() {
   const heroBgUrl = "https://i.pinimg.com/736x/be/96/49/be964954bf61779aa1bae84b0dfa2c88.jpg";
 
   return (
-    <section className="relative pt-36 pb-32 md:pt-48 md:pb-48 text-center overflow-hidden">
+    <section className="relative pt-28 pb-24 md:pt-40 md:pb-32 text-center overflow-hidden">
       <div className="absolute inset-0 z-0">
         <Image
           src={heroBgUrl}
