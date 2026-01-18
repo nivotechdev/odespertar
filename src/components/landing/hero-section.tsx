@@ -1,8 +1,12 @@
 import { Button } from '@/components/ui/button'
 import { Badge } from '@/components/ui/badge'
-import { ShieldCheck, Zap, Gem } from 'lucide-react'
+import { ShieldCheck, Zap, Gem, PlayCircle } from 'lucide-react'
+import Image from 'next/image'
+import { PlaceHolderImages } from '@/lib/placeholder-images'
 
 export function HeroSection() {
+  const vslPlaceholder = PlaceHolderImages.find(p => p.id === 'vsl-placeholder');
+
   return (
     <section className="relative pt-48 pb-32 md:pt-64 md:pb-48 text-center bg-background bg-hero-glow bg-no-repeat bg-top overflow-hidden">
       <div className="container mx-auto px-4 md:px-6 relative z-10 flex flex-col items-center">
@@ -15,6 +19,27 @@ export function HeroSection() {
         <p className="mt-6 max-w-3xl mx-auto text-lg md:text-xl text-muted-foreground">
           Descubra o método passo a passo para construir uma vida com mais disciplina, propósito e autoconfiança inabalável.
         </p>
+
+        {vslPlaceholder && (
+          <div className="mt-8 max-w-4xl mx-auto w-full">
+            <div className="relative aspect-video rounded-xl overflow-hidden shadow-2xl shadow-primary/10 border border-border cursor-pointer group">
+              <Image
+                src={vslPlaceholder.imageUrl}
+                alt={vslPlaceholder.description}
+                fill
+                className="object-cover transition-transform duration-500 group-hover:scale-105"
+                data-ai-hint={vslPlaceholder.imageHint}
+              />
+              <div className="absolute inset-0 bg-black/50 flex items-center justify-center transition-all duration-300 group-hover:bg-black/30">
+                <PlayCircle className="w-20 h-20 text-primary/80 group-hover:text-primary transition-all duration-300 group-hover:scale-110" />
+              </div>
+            </div>
+            <p className="mt-4 text-center text-sm text-muted-foreground">
+              Assista ao vídeo para entender como 'O Despertar' pode transformar sua vida.
+            </p>
+          </div>
+        )}
+
         <div className="mt-8 flex justify-center">
           <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground font-bold text-lg px-8 py-6 rounded-full shadow-lg shadow-primary/20 transition-transform transform hover:scale-105" asChild>
             <a href="#">GARANTIR MEU ACESSO AGORA</a>
