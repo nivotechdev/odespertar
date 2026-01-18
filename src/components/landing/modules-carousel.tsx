@@ -33,7 +33,7 @@ export function ModulesCarousel() {
           WebkitMaskImage: 'linear-gradient(to right, transparent, black 20%, black 80%, transparent)',
         }}
       >
-        <div className="flex w-max animate-scroll hover:[animation-play-state:paused]">
+        <div className="flex w-max animate-scroll">
           {extendedModules.map((module, index) => (
             <div
               key={`${module.title}-${index}`}
