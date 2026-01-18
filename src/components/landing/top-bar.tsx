@@ -1,7 +1,13 @@
 export function TopBar() {
+  const message = "🔥 Último dia para garantir seu acesso";
   return (
-    <div className="fixed top-0 left-0 right-0 z-50 flex h-12 items-center justify-center bg-primary px-4 text-center font-bold text-primary-foreground">
-      <p>🔥 Último dia para garantir seu acesso</p>
+    <div className="fixed top-0 left-0 right-0 z-50 h-12 overflow-hidden bg-primary text-primary-foreground">
+      <div className="flex w-max h-full items-center animate-scroll-fast">
+        <p className="px-6 text-center font-bold whitespace-nowrap">{message}</p>
+        <p className="px-6 text-center font-bold whitespace-nowrap">{message}</p>
+        <p className="px-6 text-center font-bold whitespace-nowrap">{message}</p>
+        <p className="px-6 text-center font-bold whitespace-nowrap">{message}</p>
+      </div>
     </div>
   )
 }
