@@ -1,15 +1,17 @@
 "use client"
+import Image from 'next/image';
 
 const modules = [
-  'Rotina de Sucesso',
-  'Sair do Automático',
-  'Shape Lendário',
-  'Autocontrole',
-  'Confiança',
-  'Mente Blindada',
-  'Lei da Atração',
-  'Instagram Atrativo',
-]
+  { title: 'Rotina de Sucesso', src: 'https://picsum.photos/seed/1/450/788', hint: 'success routine' },
+  { title: 'Fora do Automático', src: '/images/module_fora_do_automatico.png', hint: 'man looking away mist' },
+  { title: 'Shape Lendário', src: 'https://picsum.photos/seed/3/450/788', hint: 'legendary body' },
+  { title: 'Autocontrole', src: 'https://picsum.photos/seed/4/450/788', hint: 'self control' },
+  { title: 'Confiança', src: 'https://picsum.photos/seed/5/450/788', hint: 'confidence' },
+  { title: 'Mente Blindada', src: 'https://picsum.photos/seed/6/450/788', hint: 'strong mind' },
+  { title: 'Lei da Atração', src: 'https://picsum.photos/seed/7/450/788', hint: 'law attraction' },
+  { title: 'Instagram Atrativo', src: 'https://picsum.photos/seed/8/450/788', hint: 'attractive instagram' },
+];
+
 
 const extendedModules = [...modules, ...modules]
 
@@ -34,12 +36,17 @@ export function ModulesCarousel() {
         <div className="flex w-max animate-scroll hover:[animation-play-state:paused]">
           {extendedModules.map((module, index) => (
             <div
-              key={index}
-              className="flex-shrink-0 w-64 mx-4"
+              key={`${module.title}-${index}`}
+              className="flex-shrink-0 w-[256px] mx-4"
             >
-              <div className="bg-card border border-border rounded-xl p-6 h-40 text-center flex items-center justify-center">
-                <h3 className="text-xl font-bold font-headline text-primary">{module}</h3>
-              </div>
+              <Image
+                src={module.src}
+                alt={module.title}
+                width={256}
+                height={449}
+                className="rounded-xl object-cover"
+                data-ai-hint={module.hint}
+              />
             </div>
           ))}
         </div>
