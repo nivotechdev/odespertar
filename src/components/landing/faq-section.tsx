@@ -7,24 +7,24 @@ import {
 
 const faqItems = [
   {
-    question: 'Como terei acesso ao produto?',
-    answer: 'O acesso é imediato após a confirmação do pagamento. Você receberá um e-mail com todas as instruções e seu link de acesso à nossa plataforma exclusiva.',
-  },
-  {
-    question: 'Este produto é para mim?',
+    question: 'Para quem é o produto?',
     answer: 'Se você se sente estagnado, sem disciplina, propósito ou controle sobre sua vida, e deseja uma transformação real e estruturada, então "O Despertar" é para você.',
   },
   {
-    question: 'Qual a garantia?',
-    answer: 'Oferecemos uma garantia incondicional de 7 dias. Se por qualquer motivo você não estiver satisfeito, basta solicitar o reembolso e devolveremos 100% do seu dinheiro.',
+    question: 'Como funciona o acesso?',
+    answer: 'O acesso é 100% online e imediato após a confirmação da sua inscrição. Você receberá os dados de login no seu e-mail e poderá começar quando quiser.',
   },
   {
-    question: 'Posso acessar em qualquer dispositivo?',
-    answer: 'Sim! Nossa plataforma é totalmente responsiva e pode ser acessada de qualquer dispositivo com acesso à internet, como celular, tablet, computador ou smart TV.',
+    question: 'Em quanto tempo vejo resultados?',
+    answer: 'Os resultados variam, mas com dedicação, você pode começar a sentir mudanças de mentalidade e disciplina nas primeiras semanas. A transformação completa é uma jornada contínua.',
   },
   {
-    question: 'Que tipo de conteúdo vou encontrar?',
-    answer: 'Você encontrará videoaulas práticas e diretas, materiais de apoio em PDF, exercícios e uma comunidade para troca de experiências. É um método completo para sua evolução.',
+    question: 'Funciona para quem está perdido?',
+    answer: 'Sim. O método foi desenhado para trazer clareza e direção, sendo ideal para quem se sente perdido e busca um novo rumo na vida.',
+  },
+  {
+    question: 'Como recebo o acesso?',
+    answer: 'O acesso é imediato após a confirmação do pagamento. Você receberá um e-mail com todas as instruções e seu link de acesso à nossa plataforma exclusiva.',
   },
 ]
 

@@ -18,7 +18,7 @@ export function ModulesCarousel() {
     <section id="modules" className="py-12 md:py-24 bg-card/50">
       <div className="container mx-auto text-center">
         <h2 className="font-headline text-3xl md:text-4xl font-bold">
-          O Que Você Vai <span className="text-primary">Despertar</span>
+          Cresça nas <span className="text-primary">principais esferas</span> da vida
         </h2>
         <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
           Uma jornada completa através de módulos transformadores.

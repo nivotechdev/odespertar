@@ -13,7 +13,7 @@ export function CtaSection() {
         </p>
         <div className="mt-8 flex justify-center">
           <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground font-bold text-lg px-8 py-6 rounded-full shadow-lg shadow-primary/20 transition-transform transform hover:scale-105" asChild>
-            <a href="#">Despertar agora</a>
+            <a href="#">DESPERTAR AGORA</a>
           </Button>
         </div>
         <div className="mt-4">
