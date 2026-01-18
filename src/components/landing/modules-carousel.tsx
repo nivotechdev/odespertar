@@ -6,7 +6,7 @@ const modules = [
   { title: 'Fora do Automático', src: 'https://picsum.photos/seed/2/450/788', hint: 'man looking away mist' },
   { title: 'Shape Lendário', src: 'https://i.pinimg.com/736x/cd/d5/52/cdd55271f0868edb1467fef8c45480d9.jpg', hint: 'legendary body' },
   { title: 'Autocontrole', src: 'https://i.pinimg.com/736x/20/cb/c5/20cbc5b336f2db029de3322a00b3f1ad.jpg', hint: 'self control' },
-  { title: 'Confiança', src: 'https://picsum.photos/seed/5/450/788', hint: 'confidence' },
+  { title: 'Confiança', src: 'https://i.pinimg.com/736x/7f/bd/6d/7fbd6de4933b4d7860c644ba1c42bec5.jpg', hint: 'wolf confidence' },
   { title: 'Mente Blindada', src: 'https://picsum.photos/seed/6/450/788', hint: 'strong mind' },
   { title: 'Lei da Atração', src: 'https://picsum.photos/seed/7/450/788', hint: 'couple romance' },
   { title: 'Instagram Atrativo', src: 'https://picsum.photos/seed/8/450/788', hint: 'attractive instagram' },
