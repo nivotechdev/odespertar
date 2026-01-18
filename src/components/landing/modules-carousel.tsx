@@ -8,7 +8,7 @@ const modules = [
   { title: 'Autocontrole', src: 'https://picsum.photos/seed/4/450/788', hint: 'self control' },
   { title: 'Confiança', src: 'https://picsum.photos/seed/5/450/788', hint: 'confidence' },
   { title: 'Mente Blindada', src: 'https://picsum.photos/seed/6/450/788', hint: 'strong mind' },
-  { title: 'Lei da Atração', src: 'https://picsum.photos/seed/7/450/788', hint: 'law attraction' },
+  { title: 'Lei da Atração', src: '/images/module_lei_da_atracao.png', hint: 'couple romance' },
   { title: 'Instagram Atrativo', src: 'https://picsum.photos/seed/8/450/788', hint: 'attractive instagram' },
 ];
 
