@@ -9,6 +9,7 @@ import { ProblemSection } from '@/components/landing/problem-section'
 import { SocialProofSection } from '@/components/landing/social-proof-section'
 import { SolutionSection } from '@/components/landing/solution-section'
 import { TopBar } from '@/components/landing/top-bar'
+import { GuaranteeSection } from '@/components/landing/guarantee-section'
 
 export default function Home() {
   return (
@@ -21,6 +22,7 @@ export default function Home() {
         <SolutionSection />
         <ModulesCarousel />
         <BenefitsSection />
+        <GuaranteeSection />
         <SocialProofSection />
         <FaqSection />
         <CtaSection />
