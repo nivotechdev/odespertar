@@ -8,7 +8,7 @@ export function HeroSection() {
   const vslPlaceholder = PlaceHolderImages.find(p => p.id === 'vsl-placeholder');
 
   return (
-    <section className="relative pt-48 pb-32 md:pt-64 md:pb-48 text-center bg-background bg-hero-glow bg-no-repeat bg-top overflow-hidden">
+    <section className="relative pt-36 pb-32 md:pt-48 md:pb-48 text-center bg-background bg-hero-glow bg-no-repeat bg-top overflow-hidden">
       <div className="container mx-auto px-4 md:px-6 relative z-10 flex flex-col items-center">
         <Badge variant="secondary" className="mb-4 bg-transparent text-muted-foreground backdrop-blur-sm">
           O que acontece quando você acorda para sua vida?
