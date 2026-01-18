@@ -24,7 +24,7 @@ export function HeroSection() {
       </div>
 
       <div className="container mx-auto px-4 md:px-6 relative z-10 flex flex-col items-center">
-        <Badge variant="secondary" className="mb-4 bg-transparent text-muted-foreground backdrop-blur-sm">
+        <Badge variant="secondary" className="mb-4 bg-transparent text-foreground backdrop-blur-sm text-sm">
           O que acontece quando você acorda para sua vida?
         </Badge>
         <h1 className="font-headline text-4xl md:text-6xl lg:text-7xl font-bold tracking-tight text-foreground">
