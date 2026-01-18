@@ -4,11 +4,7 @@ import { ShieldCheck, Zap, Gem } from 'lucide-react'
 
 export function HeroSection() {
   return (
-    <section className="relative pt-48 pb-32 md:pt-64 md:pb-48 text-center bg-background overflow-hidden">
-      <div className="absolute inset-0 bg-grid-pattern opacity-[0.03]"></div>
-      <div className="absolute inset-0 bg-gradient-to-b from-background via-transparent to-background"></div>
-      <div className="absolute -top-1/4 left-1/2 -translate-x-1/2 w-[200%] h-[150%] rounded-[100%] bg-primary/5 blur-[80px]"></div>
-
+    <section className="relative pt-48 pb-32 md:pt-64 md:pb-48 text-center bg-background bg-hero-glow bg-no-repeat bg-top overflow-hidden">
       <div className="container mx-auto px-4 md:px-6 relative z-10 flex flex-col items-center">
         <Badge variant="secondary" className="mb-4 bg-transparent text-muted-foreground backdrop-blur-sm">
           O que acontece quando você acorda para sua vida?
