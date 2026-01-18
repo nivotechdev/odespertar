@@ -9,7 +9,6 @@ export async function ProblemSection() {
       problemText = result.problemText
     }
   } catch (error) {
-    console.error("Failed to generate problem section:", error)
     // Fallback text is already set
   }
 

@@ -18,7 +18,6 @@ export async function SocialProofSection() {
       testimonials = result
     }
   } catch (error) {
-    console.error("Failed to populate testimonials:", error)
     // Fallback data is already set
   }
 
