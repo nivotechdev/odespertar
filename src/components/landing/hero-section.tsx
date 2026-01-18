@@ -6,9 +6,23 @@ import { PlaceHolderImages } from '@/lib/placeholder-images'
 
 export function HeroSection() {
   const vslPlaceholder = PlaceHolderImages.find(p => p.id === 'vsl-placeholder');
+  const heroBgUrl = "https://i.pinimg.com/736x/be/96/49/be964954bf61779aa1bae84b0dfa2c88.jpg";
 
   return (
-    <section className="relative pt-36 pb-32 md:pt-48 md:pb-48 text-center bg-background bg-hero-glow bg-no-repeat bg-top overflow-hidden">
+    <section className="relative pt-36 pb-32 md:pt-48 md:pb-48 text-center overflow-hidden">
+      <div className="absolute inset-0 z-0">
+        <Image
+          src={heroBgUrl}
+          alt="Homem de costas olhando para o horizonte montanhoso"
+          fill
+          className="object-cover"
+          data-ai-hint="man horizon mountains"
+          priority
+        />
+        <div className="absolute inset-0 bg-background/70" />
+        <div className="absolute inset-0 bg-hero-glow bg-no-repeat bg-top" />
+      </div>
+
       <div className="container mx-auto px-4 md:px-6 relative z-10 flex flex-col items-center">
         <Badge variant="secondary" className="mb-4 bg-transparent text-muted-foreground backdrop-blur-sm">
           O que acontece quando você acorda para sua vida?
