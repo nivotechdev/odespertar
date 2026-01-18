@@ -13,6 +13,10 @@ export function TopBar() {
         <p className="px-6 text-center font-bold whitespace-nowrap">{message}</p>
         <p className="px-6 text-center font-bold whitespace-nowrap">{message}</p>
         <p className="px-6 text-center font-bold whitespace-nowrap">{message}</p>
+        <p className="px-6 text-center font-bold whitespace-nowrap">{message}</p>
+        <p className="px-6 text-center font-bold whitespace-nowrap">{message}</p>
+        <p className="px-6 text-center font-bold whitespace-nowrap">{message}</p>
+        <p className="px-6 text-center font-bold whitespace-nowrap">{message}</p>
       </div>
     </div>
   )
