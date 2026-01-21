@@ -1,5 +1,12 @@
 "use client"
 import Image from 'next/image';
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+  CarouselNext,
+  CarouselPrevious,
+} from "@/components/ui/carousel"
 
 const modules = [
   { title: 'Rotina de Sucesso', src: 'https://i.pinimg.com/736x/b9/15/1b/b9151bcf68cc0723a561d417696e1754.jpg', hint: 'success routine' },
@@ -12,9 +19,6 @@ const modules = [
   { title: 'Crescimento Espiritual', src: 'https://i.pinimg.com/736x/ce/a2/72/cea2722cea42fa6da63811506c0a6aa5.jpg', hint: 'spiritual growth' },
 ];
 
-
-const extendedModules = [...modules, ...modules]
-
 export function ModulesCarousel() {
   return (
     <section id="modules" className="py-12 md:py-24 bg-background bg-carousel-glow bg-no-repeat bg-center">
@@ -26,30 +30,33 @@ export function ModulesCarousel() {
           Uma jornada completa através de módulos transformadores.
         </p>
       </div>
-      <div
-        className="relative mt-12 w-full overflow-hidden"
-        style={{
-          maskImage: 'linear-gradient(to right, transparent, black 20%, black 80%, transparent)',
-          WebkitMaskImage: 'linear-gradient(to right, transparent, black 20%, black 80%, transparent)',
-        }}
-      >
-        <div className="flex w-max animate-scroll">
-          {extendedModules.map((module, index) => (
-            <div
-              key={`${module.title}-${index}`}
-              className="flex-shrink-0 w-[256px] mx-4"
-            >
-              <Image
-                src={module.src}
-                alt={module.title}
-                width={256}
-                height={449}
-                className="rounded-xl object-cover"
-                data-ai-hint={module.hint}
-              />
-            </div>
-          ))}
-        </div>
+      <div className="container mx-auto px-16 mt-12">
+        <Carousel
+          opts={{
+            align: "start",
+            loop: true,
+          }}
+          className="w-full"
+        >
+          <CarouselContent>
+            {modules.map((module, index) => (
+              <CarouselItem key={index} className="flex justify-center basis-full sm:basis-1/2 md:basis-1/3 lg:basis-1/4">
+                <div className="w-[256px]">
+                  <Image
+                    src={module.src}
+                    alt={module.title}
+                    width={256}
+                    height={449}
+                    className="rounded-xl object-cover"
+                    data-ai-hint={module.hint}
+                  />
+                </div>
+              </CarouselItem>
+            ))}
+          </CarouselContent>
+          <CarouselPrevious />
+          <CarouselNext />
+        </Carousel>
       </div>
     </section>
   )
