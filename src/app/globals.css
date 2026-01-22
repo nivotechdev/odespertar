@@ -82,3 +82,15 @@
     @apply bg-background text-foreground;
   }
 }
+
+@layer components {
+  .embla {
+    @apply overflow-hidden;
+  }
+  .embla__container {
+    @apply flex -ml-8;
+  }
+  .embla__slide {
+    @apply relative flex-grow-0 flex-shrink-0 min-w-0 pl-8;
+  }
+}

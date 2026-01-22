@@ -1,6 +1,10 @@
 "use client"
 import Image from 'next/image';
 import * as React from 'react';
+import useEmblaCarousel from 'embla-carousel-react'
+import Autoplay from 'embla-carousel-autoplay'
+import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from '@/components/ui/carousel'
+
 
 const modules = [
   { title: 'Rotina de Sucesso', src: 'https://i.pinimg.com/736x/ce/a2/72/cea2722cea42fa6da63811506c0a6aa5.jpg', hint: 'spiritual growth' },
@@ -8,11 +12,15 @@ const modules = [
   { title: 'Autocontrole', src: 'https://i.pinimg.com/736x/c4/db/df/c4dbdf623441a37277d208924d1f5e6e.jpg', hint: 'self control' },
   { title: 'Confiança', src: 'https://i.pinimg.com/736x/7f/bd/6d/7fbd6de4933b4d7860c644ba1c42bec5.jpg', hint: 'wolf confidence' },
   { title: 'Mente Blindada', src: 'https://i.pinimg.com/736x/23/40/85/2340852e462f0e0caca41c54965689d4.jpg', hint: 'strong mind' },
-  { title: 'Lei da Atração', src: 'https://i.pinimg.com/736x/34/0d/c2/340dc2238b6b5101dd6726bb29590e20.jpg', hint: 'galaxy space' },
   { title: 'Crescimento Espiritual', src: 'https://i.pinimg.com/736x/b9/15/1b/b9151bcf68cc0723a561d417696e1754.jpg', hint: 'success routine' },
 ];
 
 export function ModulesCarousel() {
+
+  const plugin = React.useRef(
+    Autoplay({ delay: 2000, stopOnInteraction: true, stopOnMouseEnter: false })
+  )
+
   return (
     <section id="modules" className="py-12 md:py-24 bg-background bg-carousel-glow bg-no-repeat bg-center">
       <div className="container mx-auto text-center">
@@ -23,11 +31,21 @@ export function ModulesCarousel() {
           Uma jornada completa através de módulos transformadores.
         </p>
       </div>
-      <div className="w-full inline-flex flex-nowrap overflow-hidden mt-12 [mask-image:_linear_gradient(to_right,transparent_0,_black_128px,_black_calc(100%-200px),transparent_100%)]">
-        <ul className="flex items-center justify-center md:justify-start [&_li]:mx-4 animate-infinite-scroll">
-            {modules.map((module) => (
-              <li key={module.title}>
-                <div className="w-[256px]">
+      <Carousel
+        plugins={[plugin.current]}
+        className="w-full mt-12"
+        opts={{
+          align: "start",
+          loop: true,
+          dragFree: true,
+        }}
+        onMouseEnter={plugin.current.stop}
+        onMouseLeave={plugin.current.reset}
+      >
+        <CarouselContent className="-ml-4">
+          {modules.map((module) => (
+            <CarouselItem key={module.title} className="basis-auto pl-8">
+               <div className="w-[256px]">
                   <Image
                     src={module.src}
                     alt={module.title}
@@ -37,26 +55,10 @@ export function ModulesCarousel() {
                     data-ai-hint={module.hint}
                   />
                 </div>
-              </li>
-            ))}
-        </ul>
-        <ul className="flex items-center justify-center md:justify-start [&_li]:mx-4 animate-infinite-scroll" aria-hidden="true">
-            {modules.map((module) => (
-              <li key={`${module.title}-clone`}>
-                <div className="w-[256px]">
-                  <Image
-                    src={module.src}
-                    alt={module.title}
-                    width={256}
-                    height={449}
-                    className="rounded-xl object-cover"
-                    data-ai-hint={module.hint}
-                  />
-                </div>
-              </li>
-            ))}
-        </ul>
-      </div>
+            </CarouselItem>
+          ))}
+        </CarouselContent>
+      </Carousel>
     </section>
   )
 }
