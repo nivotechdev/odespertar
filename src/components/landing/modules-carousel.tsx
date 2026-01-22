@@ -1,9 +1,6 @@
 "use client"
 import Image from 'next/image';
 import * as React from 'react';
-import Autoplay from 'embla-carousel-autoplay'
-import { Carousel, CarouselContent, CarouselItem } from '@/components/ui/carousel'
-
 
 const modules = [
   { title: 'Rotina de Sucesso', src: 'https://i.pinimg.com/736x/ce/a2/72/cea2722cea42fa6da63811506c0a6aa5.jpg', hint: 'spiritual growth' },
@@ -15,10 +12,7 @@ const modules = [
 ];
 
 export function ModulesCarousel() {
-
-  const plugin = React.useRef(
-    Autoplay({ delay: 4000, stopOnInteraction: false })
-  )
+  const duplicatedModules = [...modules, ...modules];
 
   return (
     <section id="modules" className="py-12 md:py-24 bg-background bg-carousel-glow bg-no-repeat bg-center">
@@ -30,19 +24,13 @@ export function ModulesCarousel() {
           Uma jornada completa através de módulos transformadores.
         </p>
       </div>
-      <Carousel
-        plugins={[plugin.current]}
-        className="w-full mt-12"
-        opts={{
-          align: "start",
-          loop: true,
-          dragFree: true,
-        }}
+      <div
+        className="w-full inline-flex flex-nowrap overflow-hidden mt-12 [mask-image:_linear-gradient(to_right,transparent_0,_black_128px,_black_calc(100%-200px),transparent_100%)]"
       >
-        <CarouselContent className="-ml-4">
-          {modules.map((module) => (
-            <CarouselItem key={module.title} className="basis-auto pl-8">
-               <div className="w-[256px]">
+        <ul className="flex items-center justify-center md:justify-start [&_li]:mx-4 animate-infinite-scroll">
+          {duplicatedModules.map((module, index) => (
+            <li key={`${module.title}-${index}`}>
+              <div className="w-[256px]">
                   <Image
                     src={module.src}
                     alt={module.title}
@@ -52,10 +40,10 @@ export function ModulesCarousel() {
                     data-ai-hint={module.hint}
                   />
                 </div>
-            </CarouselItem>
+            </li>
           ))}
-        </CarouselContent>
-      </Carousel>
+        </ul>
+      </div>
     </section>
   )
 }
