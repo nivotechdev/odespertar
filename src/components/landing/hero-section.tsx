@@ -29,6 +29,7 @@ export function HeroSection() {
         </Badge>
         <h1 className="font-headline text-4xl md:text-6xl lg:text-7xl font-bold tracking-tight text-foreground">
           como sair do automatico em 10 dias
+          <span className="block text-primary text-2xl md:text-4xl lg:text-5xl mt-2">mesmo que você não tenha controle da sua vida</span>
         </h1>
         <p className="mt-6 max-w-3xl mx-auto text-lg md:text-xl text-muted-foreground">
           Descubra o método passo a passo para construir uma vida com mais disciplina, propósito e autoconfiança inabalável.
