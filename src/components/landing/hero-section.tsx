@@ -32,7 +32,7 @@ export function HeroSection() {
           <span className="block text-primary text-2xl md:text-4xl lg:text-5xl mt-2">mesmo que você não tenha controle da sua vida</span>
         </h1>
         <p className="mt-6 max-w-3xl mx-auto text-lg md:text-xl text-muted-foreground">
-          Descubra o método passo a passo para construir uma vida com mais disciplina, propósito e autoconfiança inabalável.
+          Veja a maneira para construir uma vida com mais disciplina, propósito e autoconfiança.
         </p>
 
         {vslPlaceholder && (
