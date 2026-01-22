@@ -1,12 +1,6 @@
 "use client"
 import Image from 'next/image';
 import * as React from 'react';
-import {
-  Carousel,
-  CarouselContent,
-  CarouselItem,
-} from "@/components/ui/carousel"
-import Autoplay from "embla-carousel-autoplay"
 
 const modules = [
   { title: 'Rotina de Sucesso', src: 'https://i.pinimg.com/736x/ce/a2/72/cea2722cea42fa6da63811506c0a6aa5.jpg', hint: 'spiritual growth' },
@@ -19,10 +13,6 @@ const modules = [
 ];
 
 export function ModulesCarousel() {
-  const plugin = React.useRef(
-    Autoplay({ delay: 2000, stopOnInteraction: false })
-  )
-
   return (
     <section id="modules" className="py-12 md:py-24 bg-background bg-carousel-glow bg-no-repeat bg-center">
       <div className="container mx-auto text-center">
@@ -33,18 +23,10 @@ export function ModulesCarousel() {
           Uma jornada completa através de módulos transformadores.
         </p>
       </div>
-      <div className="container mx-auto px-16 mt-12">
-        <Carousel
-          plugins={[plugin.current]}
-          opts={{
-            align: "start",
-            loop: true,
-          }}
-          className="w-full"
-        >
-          <CarouselContent>
-            {modules.map((module, index) => (
-              <CarouselItem key={index} className="flex justify-center basis-full sm:basis-1/2 md:basis-1/3 lg:basis-1/4">
+      <div className="w-full inline-flex flex-nowrap overflow-hidden mt-12 [mask-image:_linear-gradient(to_right,transparent_0,_black_128px,_black_calc(100%-200px),transparent_100%)]">
+        <ul className="flex items-center justify-center md:justify-start [&_li]:mx-4 animate-infinite-scroll hover:[animation-play-state:paused]">
+            {modules.map((module) => (
+              <li key={module.title}>
                 <div className="w-[256px]">
                   <Image
                     src={module.src}
@@ -55,10 +37,25 @@ export function ModulesCarousel() {
                     data-ai-hint={module.hint}
                   />
                 </div>
-              </CarouselItem>
+              </li>
             ))}
-          </CarouselContent>
-        </Carousel>
+        </ul>
+        <ul className="flex items-center justify-center md:justify-start [&_li]:mx-4 animate-infinite-scroll hover:[animation-play-state:paused]" aria-hidden="true">
+            {modules.map((module) => (
+              <li key={`${module.title}-clone`}>
+                <div className="w-[256px]">
+                  <Image
+                    src={module.src}
+                    alt={module.title}
+                    width={256}
+                    height={449}
+                    className="rounded-xl object-cover"
+                    data-ai-hint={module.hint}
+                  />
+                </div>
+              </li>
+            ))}
+        </ul>
       </div>
     </section>
   )
