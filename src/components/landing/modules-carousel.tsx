@@ -1,9 +1,8 @@
 "use client"
 import Image from 'next/image';
 import * as React from 'react';
-import useEmblaCarousel from 'embla-carousel-react'
 import Autoplay from 'embla-carousel-autoplay'
-import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from '@/components/ui/carousel'
+import { Carousel, CarouselContent, CarouselItem } from '@/components/ui/carousel'
 
 
 const modules = [
@@ -18,7 +17,7 @@ const modules = [
 export function ModulesCarousel() {
 
   const plugin = React.useRef(
-    Autoplay({ delay: 2000, stopOnInteraction: true, stopOnMouseEnter: false })
+    Autoplay({ delay: 4000, stopOnInteraction: false })
   )
 
   return (
@@ -39,8 +38,6 @@ export function ModulesCarousel() {
           loop: true,
           dragFree: true,
         }}
-        onMouseEnter={plugin.current.stop}
-        onMouseLeave={plugin.current.reset}
       >
         <CarouselContent className="-ml-4">
           {modules.map((module) => (
