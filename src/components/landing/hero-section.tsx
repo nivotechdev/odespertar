@@ -28,7 +28,7 @@ export function HeroSection() {
           O que acontece quando você acorda para sua vida?
         </Badge>
         <h1 className="font-headline text-4xl md:text-6xl lg:text-7xl font-bold tracking-tight text-foreground">
-          Saia do automático e assuma <span className="text-primary">o controle da sua evolução</span>
+          como sair do automatico em 10 dias
         </h1>
         <p className="mt-6 max-w-3xl mx-auto text-lg md:text-xl text-muted-foreground">
           Descubra o método passo a passo para construir uma vida com mais disciplina, propósito e autoconfiança inabalável.
