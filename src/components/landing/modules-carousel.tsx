@@ -11,7 +11,7 @@ import {
 const modules = [
   { title: 'Rotina de Sucesso', src: 'https://i.pinimg.com/736x/ce/a2/72/cea2722cea42fa6da63811506c0a6aa5.jpg', hint: 'spiritual growth' },
   { title: 'Shape Lendário', src: 'https://i.pinimg.com/736x/cd/d5/52/cdd55271f0868edb1467fef8c45480d9.jpg', hint: 'legendary body' },
-  { title: 'Autocontrole', src: 'https://i.pinimg.com/736x/20/cb/c5/20cbc5b336f2db029de3322a00b3f1ad.jpg', hint: 'self control' },
+  { title: 'Autocontrole', src: 'https://i.pinimg.com/736x/c4/db/df/c4dbdf623441a37277d208924d1f5e6e.jpg', hint: 'self control' },
   { title: 'Confiança', src: 'https://i.pinimg.com/736x/7f/bd/6d/7fbd6de4933b4d7860c644ba1c42bec5.jpg', hint: 'wolf confidence' },
   { title: 'Mente Blindada', src: 'https://i.pinimg.com/736x/23/40/85/2340852e462f0e0caca41c54965689d4.jpg', hint: 'strong mind' },
   { title: 'Lei da Atração', src: 'https://i.pinimg.com/736x/34/0d/c2/340dc2238b6b5101dd6726bb29590e20.jpg', hint: 'galaxy space' },
