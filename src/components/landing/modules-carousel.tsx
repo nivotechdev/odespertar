@@ -25,17 +25,17 @@ export function ModulesCarousel() {
         </p>
       </div>
       <div
-        className="w-full inline-flex flex-nowrap overflow-hidden mt-12 [mask-image:_linear-gradient(to_right,transparent_0,_black_200px,_black_calc(100%-200px),transparent_100%)]"
+        className="w-full inline-flex flex-nowrap overflow-hidden mt-12 [mask-image:_linear-gradient(to_right,transparent_0,_black_350px,_black_calc(100%-350px),transparent_100%)]"
       >
         <ul className="flex items-center justify-center md:justify-start [&_li]:mx-8 animate-infinite-scroll">
           {duplicatedModules.map((module, index) => (
             <li key={`${module.title}-${index}`}>
-              <div className="w-[320px]">
+              <div className="w-[400px]">
                   <Image
                     src={module.src}
                     alt={module.title}
-                    width={320}
-                    height={560}
+                    width={400}
+                    height={700}
                     className="rounded-xl object-cover"
                     data-ai-hint={module.hint}
                   />
