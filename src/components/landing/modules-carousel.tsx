@@ -1,12 +1,12 @@
 "use client"
 import Image from 'next/image';
+import * as React from 'react';
 import {
   Carousel,
   CarouselContent,
   CarouselItem,
-  CarouselNext,
-  CarouselPrevious,
 } from "@/components/ui/carousel"
+import Autoplay from "embla-carousel-autoplay"
 
 const modules = [
   { title: 'Rotina de Sucesso', src: 'https://i.pinimg.com/736x/ce/a2/72/cea2722cea42fa6da63811506c0a6aa5.jpg', hint: 'spiritual growth' },
@@ -19,6 +19,10 @@ const modules = [
 ];
 
 export function ModulesCarousel() {
+  const plugin = React.useRef(
+    Autoplay({ delay: 2000, stopOnInteraction: true })
+  )
+
   return (
     <section id="modules" className="py-12 md:py-24 bg-background bg-carousel-glow bg-no-repeat bg-center">
       <div className="container mx-auto text-center">
@@ -31,6 +35,7 @@ export function ModulesCarousel() {
       </div>
       <div className="container mx-auto px-16 mt-12">
         <Carousel
+          plugins={[plugin.current]}
           opts={{
             align: "start",
             loop: true,
@@ -53,8 +58,6 @@ export function ModulesCarousel() {
               </CarouselItem>
             ))}
           </CarouselContent>
-          <CarouselPrevious />
-          <CarouselNext />
         </Carousel>
       </div>
     </section>
