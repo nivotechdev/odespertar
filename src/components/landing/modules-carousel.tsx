@@ -23,8 +23,8 @@ export function ModulesCarousel() {
           Uma jornada completa através de módulos transformadores.
         </p>
       </div>
-      <div className="w-full inline-flex flex-nowrap overflow-hidden mt-12 [mask-image:_linear-gradient(to_right,transparent_0,_black_128px,_black_calc(100%-200px),transparent_100%)]">
-        <ul className="flex items-center justify-center md:justify-start [&_li]:mx-4 animate-infinite-scroll hover:[animation-play-state:paused]">
+      <div className="w-full inline-flex flex-nowrap overflow-hidden mt-12 [mask-image:_linear_gradient(to_right,transparent_0,_black_128px,_black_calc(100%-200px),transparent_100%)]">
+        <ul className="flex items-center justify-center md:justify-start [&_li]:mx-4 animate-infinite-scroll">
             {modules.map((module) => (
               <li key={module.title}>
                 <div className="w-[256px]">
@@ -40,7 +40,7 @@ export function ModulesCarousel() {
               </li>
             ))}
         </ul>
-        <ul className="flex items-center justify-center md:justify-start [&_li]:mx-4 animate-infinite-scroll hover:[animation-play-state:paused]" aria-hidden="true">
+        <ul className="flex items-center justify-center md:justify-start [&_li]:mx-4 animate-infinite-scroll" aria-hidden="true">
             {modules.map((module) => (
               <li key={`${module.title}-clone`}>
                 <div className="w-[256px]">
