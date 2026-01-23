@@ -1,15 +1,15 @@
 import { populateTestimonials } from '@/ai/flows/populate-testimonials'
 import type { Testimonial } from '@/ai/flows/populate-testimonials'
 import { Card, CardContent } from '@/components/ui/card'
-import { Avatar, AvatarFallback } from '@/components/ui/avatar'
+import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar'
 import { Star } from 'lucide-react'
 
 export async function SocialProofSection() {
   let testimonials: Testimonial[] = [
-    { name: 'Lucas M.', text: '"O Despertar me deu a disciplina que eu sempre busquei. Finalmente sinto que estou no controle da minha vida."' },
-    { name: 'Juliana P.', text: '"Eu vivia no automático, sem saber para onde ir. Este método me deu clareza e um novo propósito. Transformador!"' },
-    { name: 'Fernando R.', text: '"Recuperei minha confiança e hoje me sinto capaz de qualquer coisa. Recomendo para todos que se sentem estagnados."' },
-    { name: 'Camila S.', text: '"A mudança na minha mentalidade foi incrível. Me sinto mais positiva, focada e resiliente. Gratidão!"' },
+    { name: 'Lucas M.', text: '"O Despertar me deu a disciplina que eu sempre busquei. Finalmente sinto que estou no controle da minha vida."', avatarUrl: 'https://i.pinimg.com/736x/fe/b0/ae/feb0aed3a20e5ccaf8c42ef37e45ae7e.jpg' },
+    { name: 'Juliana P.', text: '"Eu vivia no automático, sem saber para onde ir. Este método me deu clareza e um novo propósito. Transformador!"', avatarUrl: 'https://i.pinimg.com/736x/28/d8/59/28d859a72b8411b70c40845622359424.jpg' },
+    { name: 'Fernando R.', text: '"Recuperei minha confiança e hoje me sinto capaz de qualquer coisa. Recomendo para todos que se sentem estagnados."', avatarUrl: 'https://i.pinimg.com/736x/9f/5c/a8/9f5ca852f364023245452d3a683696a1.jpg' },
+    { name: 'Camila S.', text: '"A mudança na minha mentalidade foi incrível. Me sinto mais positiva, focada e resiliente. Gratidão!"', avatarUrl: 'https://i.pinimg.com/736x/b2/2a/1b/b22a1b9f622f605f63e696234b07f8c2.jpg' },
   ]
 
   try {
@@ -38,6 +38,7 @@ export async function SocialProofSection() {
               <CardContent className="p-0">
                 <div className="flex items-center mb-4">
                   <Avatar className="h-12 w-12 mr-4 border-2 border-primary/50">
+                    <AvatarImage src={testimonial.avatarUrl} alt={testimonial.name} />
                     <AvatarFallback className="bg-primary/20 text-primary font-bold">{testimonial.name.charAt(0)}</AvatarFallback>
                   </Avatar>
                   <div>
