@@ -7,7 +7,7 @@ import { Star } from 'lucide-react'
 export async function SocialProofSection() {
   let testimonials: Testimonial[] = [
     { name: 'Lucas M.', text: '"O Despertar me deu a disciplina que eu sempre busquei. Finalmente sinto que estou no controle da minha vida."', avatarUrl: 'https://i.pinimg.com/736x/fe/b0/ae/feb0aed3a20e5ccaf8c42ef37e45ae7e.jpg' },
-    { name: 'Juliana P.', text: '"Eu vivia no automático, sem saber para onde ir. Este método me deu clareza e um novo propósito. Transformador!"', avatarUrl: 'https://i.pinimg.com/736x/28/d8/59/28d859a72b8411b70c40845622359424.jpg' },
+    { name: 'Juliana P.', text: '"Eu vivia no automático, sem saber para onde ir. Este método me deu clareza e um novo propósito. Transformador!"', avatarUrl: 'https://i.pinimg.com/736x/e0/cd/97/e0cd97311f67cf5b5a1cea5caeda1e84.jpg' },
     { name: 'Fernando R.', text: '"Recuperei minha confiança e hoje me sinto capaz de qualquer coisa. Recomendo para todos que se sentem estagnados."', avatarUrl: 'https://i.pinimg.com/1200x/c8/b6/24/c8b6243ebaa2add145c125c6b8d34366.jpg' },
     { name: 'Camila S.', text: '"A mudança na minha mentalidade foi incrível. Me sinto mais positiva, focada e resiliente. Gratidão!"', avatarUrl: 'https://i.pinimg.com/736x/b2/2a/1b/b22a1b9f622f605f63e696234b07f8c2.jpg' },
   ]
