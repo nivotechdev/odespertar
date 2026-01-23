@@ -8,7 +8,7 @@ export function GuaranteeSection() {
           <div className="flex-shrink-0">
             <div className="relative w-32 h-32 md:w-40 md:h-40">
               <Image
-                src="https://i.pinimg.com/736x/eb/be/12/ebbe12cd4108d924df206a2f519d48b7.jpg"
+                src="https://www.lojaempreendedora.com.br/wp-content/uploads/2021/04/selo-garantia-07-dias-reembolso-100-amarelo.png"
                 alt="Selo de garantia de 7 dias"
                 fill
                 className="object-contain"

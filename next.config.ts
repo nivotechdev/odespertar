@@ -34,6 +34,12 @@ const nextConfig: NextConfig = {
         port: '',
         pathname: '/**',
       },
+      {
+        protocol: 'https',
+        hostname: 'www.lojaempreendedora.com.br',
+        port: '',
+        pathname: '/**',
+      },
     ],
   },
 };
