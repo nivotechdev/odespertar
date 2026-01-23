@@ -11,6 +11,7 @@ const modules = [
   { title: 'Crescimento Espiritual', src: 'https://i.pinimg.com/736x/b9/15/1b/b9151bcf68cc0723a561d417696e1754.jpg', hint: 'success routine' },
   { title: 'Crescimento Financeiro', src: 'https://i.pinimg.com/736x/34/0d/c2/340dc2238b6b5101dd6726bb29590e20.jpg', hint: 'money growth' },
   { title: 'Foco Absoluto', src: 'https://i.pinimg.com/736x/ac/d7/36/acd736b58dd82d1565d63d677b02bc97.jpg', hint: 'absolute focus' },
+  { title: 'Legado', src: 'https://i.pinimg.com/736x/80/8b/f4/808bf44525c3eac676ccdb6541e25c6f.jpg', hint: 'knight legacy' },
 ];
 
 export function ModulesCarousel() {
