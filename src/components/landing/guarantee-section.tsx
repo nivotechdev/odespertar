@@ -1,4 +1,4 @@
-import { ShieldCheck } from 'lucide-react'
+import Image from 'next/image'
 
 export function GuaranteeSection() {
   return (
@@ -7,11 +7,13 @@ export function GuaranteeSection() {
         <div className="max-w-4xl mx-auto flex flex-col md:flex-row items-center gap-8 rounded-xl bg-card border-border p-8 md:p-12 shadow-lg text-center md:text-left">
           <div className="flex-shrink-0">
             <div className="relative w-32 h-32 md:w-40 md:h-40">
-                <ShieldCheck className="w-full h-full text-primary" strokeWidth={1}/>
-                <div className="absolute inset-0 flex flex-col items-center justify-center gap-0">
-                    <span className="text-5xl md:text-6xl font-headline font-bold text-primary-foreground -mb-2">7</span>
-                    <span className="text-sm font-bold tracking-widest text-primary-foreground">DIAS</span>
-                </div>
+              <Image
+                src="https://i.pinimg.com/736x/eb/be/12/ebbe12cd4108d924df206a2f519d48b7.jpg"
+                alt="Selo de garantia de 7 dias"
+                fill
+                className="object-contain"
+                data-ai-hint="guarantee seal"
+              />
             </div>
           </div>
           <div>
