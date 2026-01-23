@@ -38,7 +38,7 @@ export async function SocialProofSection() {
               <CardContent className="p-0">
                 <div className="flex items-center mb-4">
                   <Avatar className="h-12 w-12 mr-4 border-2 border-primary/50">
-                    <AvatarImage src={testimonial.avatarUrl} alt={testimonial.name} />
+                    <AvatarImage src={testimonial.avatarUrl} alt={testimonial.name} className="object-cover" />
                     <AvatarFallback className="bg-primary/20 text-primary font-bold">{testimonial.name.charAt(0)}</AvatarFallback>
                   </Avatar>
                   <div>
