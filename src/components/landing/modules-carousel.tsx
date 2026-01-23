@@ -12,6 +12,7 @@ const modules = [
   { title: 'Crescimento Financeiro', src: 'https://i.pinimg.com/736x/34/0d/c2/340dc2238b6b5101dd6726bb29590e20.jpg', hint: 'money growth' },
   { title: 'Foco Absoluto', src: 'https://i.pinimg.com/736x/ac/d7/36/acd736b58dd82d1565d63d677b02bc97.jpg', hint: 'absolute focus' },
   { title: 'Legado', src: 'https://i.pinimg.com/736x/80/8b/f4/808bf44525c3eac676ccdb6541e25c6f.jpg', hint: 'knight legacy' },
+  { title: 'Paz Interior', src: 'https://i.pinimg.com/736x/1d/14/09/1d1409b7f1d792e424bd32ae2ce65129.jpg', hint: 'inner peace' },
 ];
 
 export function ModulesCarousel() {
@@ -28,16 +29,16 @@ export function ModulesCarousel() {
         </p>
       </div>
       <div
-        className="w-full inline-flex flex-nowrap overflow-hidden mt-12 [mask-image:_linear-gradient(to_right,transparent_0,_black_350px,_black_calc(100%-350px),transparent_100%)]"
+        className="w-full inline-flex flex-nowrap overflow-hidden mt-12 [mask-image:_linear-gradient(to_right,transparent_0,_black_250px,_black_calc(100%-250px),transparent_100%)]"
       >
         <ul className="flex items-center justify-center md:justify-start [&_li]:mx-8 animate-infinite-scroll">
           {duplicatedModules.map((module, index) => (
             <li key={`${module.title}-${index}`}>
-              <div className="w-[400px]">
+              <div className="w-[450px]">
                   <Image
                     src={module.src}
                     alt={module.title}
-                    width={400}
+                    width={450}
                     height={700}
                     className="rounded-xl object-cover"
                     data-ai-hint={module.hint}
