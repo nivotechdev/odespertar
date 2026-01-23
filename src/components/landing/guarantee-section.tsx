@@ -4,7 +4,7 @@ export function GuaranteeSection() {
   return (
     <section id="guarantee" className="py-12 md:py-24 bg-card/50">
       <div className="container mx-auto px-4 md:px-6">
-        <div className="max-w-4xl mx-auto flex flex-col md:flex-row items-center gap-8 rounded-xl bg-card border-border p-8 md:p-12 shadow-lg text-center md:text-left">
+        <div className="max-w-4xl mx-auto flex flex-col md:flex-row items-center gap-8 text-center md:text-left">
           <div className="flex-shrink-0">
             <div className="relative w-32 h-32 md:w-40 md:h-40">
               <Image
