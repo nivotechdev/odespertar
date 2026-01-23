@@ -28,7 +28,7 @@ export function ModulesCarousel() {
       <div
         className="w-full inline-flex flex-nowrap overflow-hidden mt-12 [mask-image:_linear-gradient(to_right,transparent_0,_black_150px,_black_calc(100%-150px),transparent_100%)]"
       >
-        <ul className="flex items-center justify-center md:justify-start [&_li]:mx-8 animate-infinite-scroll">
+        <ul className="flex items-center justify-center md:justify-start gap-8 animate-infinite-scroll">
           {duplicatedModules.map((module, index) => (
             <li key={`${module.title}-${index}`}>
               <div className="w-[450px]">
