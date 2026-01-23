@@ -13,6 +13,7 @@ const modules = [
   { title: 'Foco Absoluto', src: 'https://i.pinimg.com/736x/ac/d7/36/acd736b58dd82d1565d63d677b02bc97.jpg', hint: 'absolute focus' },
   { title: 'Legado', src: 'https://i.pinimg.com/736x/80/8b/f4/808bf44525c3eac676ccdb6541e25c6f.jpg', hint: 'knight legacy' },
   { title: 'Paz Interior', src: 'https://i.pinimg.com/736x/1d/14/09/1d1409b7f1d792e424bd32ae2ce65129.jpg', hint: 'inner peace' },
+  { title: 'Relacionamentos', src: 'https://i.pinimg.com/736x/d4/87/50/d4875097bcbeec4f4447418dfd1b7f75.jpg', hint: 'couple relationship' },
 ];
 
 export function ModulesCarousel() {
