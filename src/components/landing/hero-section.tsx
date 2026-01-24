@@ -1,3 +1,6 @@
+"use client"
+
+import { useState, useEffect } from 'react'
 import { Button } from '@/components/ui/button'
 import { Badge } from '@/components/ui/badge'
 import { ShieldCheck, Zap, Gem, PlayCircle } from 'lucide-react'
@@ -5,6 +8,16 @@ import Image from 'next/image'
 import { PlaceHolderImages } from '@/lib/placeholder-images'
 
 export function HeroSection() {
+  const [showButton, setShowButton] = useState(false);
+
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      setShowButton(true);
+    }, 120000); // 2 minutes
+
+    return () => clearTimeout(timer);
+  }, []);
+
   const vslPlaceholder = PlaceHolderImages.find(p => p.id === 'vsl-placeholder');
   const heroBgUrl = "https://whfdrrdozhyavyflgaxo.supabase.co/storage/v1/object/public/img2/Whisk_165221341c2c226a2a24fc6498a404f5dr.jpeg";
 
@@ -55,11 +68,13 @@ export function HeroSection() {
           </div>
         )}
 
-        <div className="mt-8 flex justify-center">
-          <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground font-bold text-lg px-8 py-6 rounded-full shadow-lg shadow-primary/20 transition-transform transform hover:scale-105" asChild>
-            <a href="https://pay.kiwify.com.br/hPxzinR">GARANTIR MEU ACESSO AGORA</a>
-          </Button>
-        </div>
+        {showButton && (
+          <div className="mt-8 flex justify-center">
+            <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground font-bold text-lg px-8 py-6 rounded-full shadow-lg shadow-primary/20 transition-transform transform hover:scale-105" asChild>
+              <a href="https://pay.kiwify.com.br/hPxzinR">GARANTIR MEU ACESSO AGORA</a>
+            </Button>
+          </div>
+        )}
         <div className="mt-8 flex flex-col md:flex-row items-center justify-center gap-6 md:gap-8 text-muted-foreground">
           <div className="flex items-center gap-2">
             <ShieldCheck className="w-5 h-5 text-primary" />
