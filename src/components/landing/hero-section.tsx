@@ -6,7 +6,7 @@ import { PlaceHolderImages } from '@/lib/placeholder-images'
 
 export function HeroSection() {
   const vslPlaceholder = PlaceHolderImages.find(p => p.id === 'vsl-placeholder');
-  const heroBgUrl = "https://i.pinimg.com/736x/be/96/49/be964954bf61779aa1bae84b0dfa2c88.jpg";
+  const heroBgUrl = "https://whfdrrdozhyavyflgaxo.supabase.co/storage/v1/object/public/img2/Whisk_6758092f5161a6b94d24b429bf012559dr.jpeg";
 
   return (
     <section className="relative pt-28 pb-24 md:pt-40 md:pb-32 text-center overflow-hidden">
