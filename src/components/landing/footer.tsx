@@ -6,7 +6,7 @@ export function Footer() {
   return (
     <footer className="py-12 px-4 md:px-6 bg-card/50 border-t border-border text-sm text-muted-foreground">
       <div className="container mx-auto">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           
           {/* Institutional Info */}
           <div className="space-y-4">
@@ -66,22 +66,8 @@ export function Footer() {
           </div>
         </div>
         
-        {/* Disclaimers */}
-        <div className="text-xs text-muted-foreground/80 text-center max-w-5xl mx-auto space-y-3 py-8 border-y border-border">
-          <h3 className="font-bold text-sm text-muted-foreground">Avisos Legais e Isenção de Responsabilidade</h3>
-           <p>
-            Este site não é afiliado ao Facebook, Instagram, Google ou a qualquer uma de suas entidades. O conteúdo e os produtos aqui apresentados são de inteira responsabilidade de "O Despertar".
-          </p>
-          <p>
-            Os resultados e depoimentos apresentados são individuais e podem variar de pessoa para pessoa. Não garantimos resultados específicos, pois eles dependem do comprometimento, esforço e aplicação do método por parte de cada um.
-          </p>
-          <p>
-            O conteúdo de "O Despertar" tem fins educacionais e não substitui aconselhamento profissional, médico, psicológico ou financeiro. Procure sempre um profissional qualificado para tratar de questões de saúde ou finanças.
-          </p>
-        </div>
-
         {/* Copyright */}
-        <div className="mt-8 text-center text-xs">
+        <div className="mt-12 pt-8 border-t border-border text-center text-xs">
           <p>© {currentYear} O Despertar. Todos os direitos reservados.</p>
         </div>
       </div>
