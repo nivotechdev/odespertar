@@ -1,5 +1,5 @@
 import { Logo } from '@/components/landing/logo'
-import { ShieldCheck, Lock, Award, Mail } from 'lucide-react'
+import { ShieldCheck, Lock, Award, Mail, Instagram } from 'lucide-react'
 
 export function Footer() {
   const currentYear = new Date().getFullYear()
@@ -11,11 +11,20 @@ export function Footer() {
           {/* Institutional Info */}
           <div className="space-y-4">
             <Logo />
-            <div className="text-xs space-y-2">
-              <p className="font-bold text-foreground">[NOME DA EMPRESA]</p>
-              <p>CNPJ: [SEU CNPJ]</p>
-              <p>Endereço: [SEU ENDEREÇO COMPLETO]</p>
-              <p>Suporte: <a href="mailto:[SEU E-MAIL]" className="hover:text-primary">[SEU E-MAIL]</a></p>
+            <div className="space-y-2 text-xs">
+              <h3 className="font-bold text-foreground text-sm mb-2">Contato e Redes Sociais</h3>
+              <ul className="space-y-2">
+                <li>
+                  <a href="mailto:contato@odespertar.com" className="flex items-center gap-2 hover:text-primary transition-colors">
+                    <Mail className="w-4 h-4"/> <span>contato@odespertar.com</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="#" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-primary transition-colors">
+                    <Instagram className="w-4 h-4"/> <span>@o.despertar</span>
+                  </a>
+                </li>
+              </ul>
             </div>
           </div>
 
