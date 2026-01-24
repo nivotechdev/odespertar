@@ -6,7 +6,7 @@ export function Footer() {
   return (
     <footer className="py-12 px-4 md:px-6 bg-card/50 border-t border-border text-sm text-muted-foreground">
       <div className="container mx-auto">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 text-center md:text-left">
           
           {/* Institutional Info */}
           <div className="space-y-4">
@@ -15,12 +15,12 @@ export function Footer() {
               <h3 className="font-bold text-foreground text-sm mb-2">Contato e Redes Sociais</h3>
               <ul className="space-y-2">
                 <li>
-                  <a href="mailto:contato@odespertar.com" className="flex items-center gap-2 hover:text-primary transition-colors">
+                  <a href="mailto:contato@odespertar.com" className="flex items-center justify-center md:justify-start gap-2 hover:text-primary transition-colors">
                     <Mail className="w-4 h-4"/> <span>contato@odespertar.com</span>
                   </a>
                 </li>
                 <li>
-                  <a href="#" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-primary transition-colors">
+                  <a href="#" target="_blank" rel="noopener noreferrer" className="flex items-center justify-center md:justify-start gap-2 hover:text-primary transition-colors">
                     <Instagram className="w-4 h-4"/> <span>@o.despertar</span>
                   </a>
                 </li>
@@ -42,7 +42,7 @@ export function Footer() {
           {/* Trust Seals & Support */}
           <div className="space-y-4">
             <h3 className="font-bold text-foreground">Sua Compra Segura</h3>
-            <div className="flex items-start gap-6">
+            <div className="flex items-start justify-center md:justify-start gap-6">
               <div className="flex flex-col items-center gap-1 text-xs text-center">
                 <Lock className="w-7 h-7 text-primary" />
                 <span>Ambiente<br/>Seguro</span>
@@ -57,11 +57,11 @@ export function Footer() {
               </div>
             </div>
              <div className="mt-6 pt-4 border-t border-border/50">
-                <p className="text-xs flex items-start gap-2">
+                <p className="text-xs flex items-start justify-center md:justify-start gap-2">
                     <Mail className="w-4 h-4 mt-0.5 shrink-0"/>
                     <span className="font-semibold">Ficou com alguma dúvida?</span>
                 </p>
-                 <p className="text-xs ml-6">Fale conosco através do e-mail de suporte.</p>
+                 <p className="text-xs md:ml-6">Fale conosco através do e-mail de suporte.</p>
              </div>
           </div>
         </div>
