@@ -29,19 +29,13 @@ const problemSectionPrompt = ai.definePrompt({
   name: 'problemSectionPrompt',
   input: {schema: ProblemSectionInputSchema},
   output: {schema: ProblemSectionOutputSchema},
-  prompt: `You are an empathetic marketing expert. Your task is to generate text for the problem section of a landing page for a personal development product called "{{productName}}".
+  prompt: `You are an empathetic marketing expert. Your task is to generate a short and simple text (around 2-3 sentences) for the problem section of a landing page for a personal development product called "{{productName}}".
 
-The text should address common pain points such as lack of discipline, feeling stuck in routine, loss of purpose, and other related concerns.
+The text should address common pain points such as lack of discipline, feeling stuck in routine, and loss of purpose.
 
-The tone should be direct, emotional, empathetic, and easily accessible.
+The tone should be direct, emotional, and empathetic.
 
-Focus on resonating with potential customers by addressing their specific concerns and painting a picture of the struggles they might be facing. 
-
-Do not use generic text or lorem ipsum. Write persuasive and human-sounding copy.
-
-Here's an example of how the output should be structured:
-
-"Are you tired of feeling stuck in the same old routine? Do you struggle with a lack of discipline and a constant feeling of being lost? You're not alone. Many people feel this way, trapped in a cycle of unfulfillment and a lack of purpose."
+Example: "Cansado da rotina e da falta de disciplina? Sentindo que a vida passa no automático, sem propósito? Você não está sozinho nessa jornada."
 
 Now, generate the problem section text:
 `,

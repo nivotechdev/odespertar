@@ -1,7 +1,7 @@
 import { generateProblemSection } from '@/ai/flows/generate-problem-section'
 
 export async function ProblemSection() {
-  let problemText = "Você se sente preso em uma rotina que não te satisfaz? A falta de disciplina te impede de alcançar seus objetivos, enquanto a vida passa no automático. Seu corpo e mente parecem estar fora de controle, e a sensação de falta de propósito só aumenta a cada dia. Você não está sozinho nessa jornada de frustração."
+  let problemText = "Cansado da rotina, da falta de disciplina e de uma vida sem propósito? Você não está só. Muitas pessoas se sentem presas no automático, adiando a vida que realmente desejam."
 
   try {
     const result = await generateProblemSection({ productName: 'O Despertar' })
