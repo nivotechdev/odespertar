@@ -25,9 +25,9 @@ export default function Home() {
         <BonusSection />
         <BenefitsSection />
         <GuaranteeSection />
+        <CtaSection />
         <SocialProofSection />
         <FaqSection />
-        <CtaSection />
       </main>
       <Footer />
     </div>
