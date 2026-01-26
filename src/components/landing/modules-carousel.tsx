@@ -31,7 +31,7 @@ export function ModulesCarousel() {
         <ul className="flex items-center justify-center md:justify-start gap-8 animate-infinite-scroll">
           {duplicatedModules.map((module, index) => (
             <li key={`${module.title}-${index}`}>
-              <div className="w-[450px]">
+              <div className="w-[300px] md:w-[450px]">
                   <Image
                     src={module.src}
                     alt={module.title}
