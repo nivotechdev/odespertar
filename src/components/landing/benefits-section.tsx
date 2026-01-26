@@ -1,5 +1,5 @@
 import { Card, CardHeader, CardTitle, CardDescription } from '@/components/ui/card'
-import { ShieldCheck, Target, TrendingUp, Gem, BrainCircuit } from 'lucide-react'
+import { ShieldCheck, TrendingUp, Gem, BrainCircuit } from 'lucide-react'
 import type { LucideIcon } from 'lucide-react'
 
 type Benefit = {
@@ -9,11 +9,6 @@ type Benefit = {
 }
 
 const benefits: Benefit[] = [
-  {
-    icon: Target,
-    title: 'Clareza de Propósito',
-    description: 'Defina seus objetivos de vida e crie um plano de ação para alcançá-los com foco total.',
-  },
   {
     icon: ShieldCheck,
     title: 'Autocontrole Inabalável',
@@ -48,7 +43,7 @@ export function BenefitsSection() {
             Veja o que você vai conquistar ao aplicar o método "O Despertar".
           </p>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8 max-w-4xl mx-auto">
           {benefits.map((benefit) => (
             <Card key={benefit.title} className="bg-card border-border hover:border-primary/50 transition-colors duration-300">
               <CardHeader>
