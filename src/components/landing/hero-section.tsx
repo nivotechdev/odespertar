@@ -69,10 +69,18 @@ export function HeroSection() {
         )}
 
         {showButton && (
-          <div className="mt-8 flex justify-center">
-            <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground font-bold text-lg px-8 py-6 rounded-full shadow-lg shadow-primary/20 transition-transform transform hover:scale-105" asChild>
-              <a href="https://pay.kiwify.com.br/hPxzinR">GARANTIR MEU ACESSO AGORA</a>
-            </Button>
+          <div className="mt-8">
+            <div className="mb-6 text-2xl md:text-3xl font-bold">
+              <span className="text-muted-foreground">de </span>
+              <span className="text-red-500 line-through">R$147,90</span>
+              <span className="text-muted-foreground"> por apenas </span>
+              <span className="text-primary">R$19,90</span>
+            </div>
+            <div className="flex justify-center">
+              <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground font-bold text-lg px-8 py-6 rounded-full shadow-lg shadow-primary/20 transition-transform transform hover:scale-105" asChild>
+                <a href="https://pay.kiwify.com.br/hPxzinR">GARANTIR MEU ACESSO AGORA</a>
+              </Button>
+            </div>
           </div>
         )}
         <div className="mt-8 flex flex-col md:flex-row items-center justify-center gap-6 md:gap-8 text-muted-foreground">
