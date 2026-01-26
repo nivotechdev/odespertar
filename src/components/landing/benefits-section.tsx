@@ -1,5 +1,5 @@
 import { Card, CardHeader, CardTitle, CardDescription } from '@/components/ui/card'
-import { Zap, ShieldCheck, Target, TrendingUp, Gem, BrainCircuit } from 'lucide-react'
+import { ShieldCheck, Target, TrendingUp, Gem, BrainCircuit } from 'lucide-react'
 import type { LucideIcon } from 'lucide-react'
 
 type Benefit = {
@@ -9,11 +9,6 @@ type Benefit = {
 }
 
 const benefits: Benefit[] = [
-  {
-    icon: Zap,
-    title: 'Energia Renovada',
-    description: 'Aprenda a gerenciar sua energia para ter mais disposição e produtividade no dia a dia.',
-  },
   {
     icon: Target,
     title: 'Clareza de Propósito',
