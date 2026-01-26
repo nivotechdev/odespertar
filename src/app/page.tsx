@@ -24,8 +24,8 @@ export default function Home() {
         <ModulesCarousel />
         <BonusSection />
         <BenefitsSection />
-        <GuaranteeSection />
         <CtaSection />
+        <GuaranteeSection />
         <SocialProofSection />
         <FaqSection />
       </main>
