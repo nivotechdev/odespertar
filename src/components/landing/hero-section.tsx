@@ -3,12 +3,17 @@
 import { useState, useEffect } from 'react'
 import { Button } from '@/components/ui/button'
 import { Badge } from '@/components/ui/badge'
-import { ShieldCheck, Zap, Gem } from 'lucide-react'
+import { ShieldCheck, Zap, Gem, PlayCircle } from 'lucide-react'
 import Image from 'next/image'
 
 export function HeroSection() {
   const [showButton, setShowButton] = useState(false);
-  const [videoUrl, setVideoUrl] = useState('https://www.youtube.com/embed/geLAN6y58KU');
+  const [isPlaying, setIsPlaying] = useState(false);
+
+  const videoId = 'geLAN6y58KU';
+  const videoUrl = `https://www.youtube.com/embed/${videoId}`;
+  const videoThumbnailUrl = `https://img.youtube.com/vi/${videoId}/maxresdefault.jpg`;
+
 
   useEffect(() => {
     const timer = setTimeout(() => {
@@ -48,14 +53,28 @@ export function HeroSection() {
         </p>
 
         <div className="mt-8 max-w-4xl mx-auto w-full">
-          <div className="relative aspect-video rounded-xl overflow-hidden shadow-2xl shadow-primary/10 border border-border">
-            <iframe
-              src={videoUrl}
-              title="Vídeo de Apresentação"
-              className="absolute top-0 left-0 w-full h-full"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-              allowFullScreen
-            ></iframe>
+          <div className="relative aspect-video rounded-xl overflow-hidden shadow-2xl shadow-primary/10 border border-border group">
+            {isPlaying ? (
+              <iframe
+                src={`${videoUrl}?autoplay=1&rel=0`}
+                title="Vídeo de Apresentação"
+                className="absolute top-0 left-0 w-full h-full"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowFullScreen
+              ></iframe>
+            ) : (
+              <button className="relative w-full h-full cursor-pointer" onClick={() => setIsPlaying(true)}>
+                <Image
+                  src={videoThumbnailUrl}
+                  alt="Apresentação do produto O Despertar"
+                  fill
+                  className="object-cover transition-transform duration-500 group-hover:scale-105"
+                />
+                <div className="absolute inset-0 bg-black/40 group-hover:bg-black/30 transition-colors duration-300 flex items-center justify-center">
+                  <PlayCircle className="w-20 h-20 text-primary/80 group-hover:text-primary transition-all duration-300 group-hover:scale-110" />
+                </div>
+              </button>
+            )}
           </div>
           <p className="mt-4 text-center text-sm text-muted-foreground">
             Assista ao vídeo para entender como 'O Despertar' pode transformar sua vida.
