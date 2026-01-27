@@ -8,7 +8,7 @@ import Image from 'next/image'
 
 export function HeroSection() {
   const [showButton, setShowButton] = useState(false);
-  const [videoUrl, setVideoUrl] = useState('');
+  const [videoUrl, setVideoUrl] = useState('https://www.youtube.com/embed/geLAN6y58KU');
 
   useEffect(() => {
     const timer = setTimeout(() => {
