@@ -1,31 +1,7 @@
 "use client"
 
-import { useState, useEffect } from 'react'
-
 export function TopBar() {
-  const [timeLeft, setTimeLeft] = useState(180); // 3 minutes in seconds
-  const [showCarousel, setShowCarousel] = useState(false);
-
-  useEffect(() => {
-    const timer = setInterval(() => {
-      setTimeLeft(prevTime => {
-        if (prevTime <= 1) {
-          clearInterval(timer);
-          setShowCarousel(true);
-          return 0;
-        }
-        return prevTime - 1;
-      });
-    }, 1000);
-
-    return () => clearInterval(timer);
-  }, []);
-
   const message = "🔥 Último dia para garantir seu acesso";
-
-  if (!showCarousel) {
-    return null;
-  }
 
   return (
     <div
