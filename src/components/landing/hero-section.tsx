@@ -61,7 +61,7 @@ export function HeroSection() {
                 allowFullScreen
               ></iframe>
           </div>
-          <p className="mt-4 text-center text-sm text-muted-foreground">
+          <p className="mt-6 text-center text-sm text-muted-foreground">
             Assista ao vídeo para entender como 'O Despertar' pode transformar sua vida.
           </p>
         </div>
