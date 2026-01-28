@@ -16,7 +16,7 @@ export function Footer() {
               <h3 className="font-bold text-foreground text-sm mb-2">Contato e Redes Sociais</h3>
               <ul className="space-y-2">
                 <li>
-                  <a href="mailto:contato@base_mental.com" className="flex items-center justify-center md:justify-start gap-2 hover:text-primary transition-colors">
+                  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=contato@base_mental.com" target="_blank" rel="noopener noreferrer" className="flex items-center justify-center md:justify-start gap-2 hover:text-primary transition-colors">
                     <Mail className="w-4 h-4"/> <span>contato@base_mental.com</span>
                   </a>
                 </li>
