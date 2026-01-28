@@ -1,6 +1,7 @@
 "use client"
 import Image from 'next/image';
 import * as React from 'react';
+import { cn } from '@/lib/utils';
 
 const modules = [
   { title: 'Rotina de Sucesso', src: 'https://i.pinimg.com/736x/ce/a2/72/cea2722cea42fa6da63811506c0a6aa5.jpg', hint: 'spiritual growth' },
@@ -14,9 +15,43 @@ const modules = [
 
 export function ModulesCarousel() {
   const duplicatedModules = [...modules, ...modules, ...modules, ...modules];
+  const [isVisible, setIsVisible] = React.useState(false);
+  const sectionRef = React.useRef<HTMLElement>(null);
+
+  React.useEffect(() => {
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setIsVisible(true);
+          observer.unobserve(entry.target);
+        }
+      },
+      {
+        threshold: 0.1,
+      }
+    );
+
+    const currentRef = sectionRef.current;
+    if (currentRef) {
+      observer.observe(currentRef);
+    }
+
+    return () => {
+      if (currentRef) {
+        observer.unobserve(currentRef);
+      }
+    };
+  }, []);
 
   return (
-    <section id="modules" className="py-12 md:py-24 bg-background bg-carousel-glow bg-no-repeat bg-center">
+    <section
+      id="modules"
+      ref={sectionRef}
+      className={cn(
+        'py-12 md:py-24 bg-background bg-carousel-glow bg-no-repeat bg-center transition-all duration-700 ease-out',
+        isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-5'
+      )}
+    >
       <div className="container mx-auto text-center">
         <h2 className="font-headline text-3xl md:text-4xl font-bold">
           Cresça nas <span className="text-primary">principais esferas</span> da vida

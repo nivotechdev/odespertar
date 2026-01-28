@@ -3,6 +3,7 @@ import type { Testimonial } from '@/ai/flows/populate-testimonials'
 import { Card, CardContent } from '@/components/ui/card'
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar'
 import { Star } from 'lucide-react'
+import { AnimatedSection } from '@/components/landing/animated-section'
 
 export async function SocialProofSection() {
   let testimonials: Testimonial[] = [
@@ -22,7 +23,7 @@ export async function SocialProofSection() {
   }
 
   return (
-    <section id="social-proof" className="py-12 md:py-24 bg-card/50">
+    <AnimatedSection id="social-proof" className="py-12 md:py-24 bg-card/50">
       <div className="container mx-auto px-4 md:px-6">
         <div className="text-center mb-12">
           <h2 className="font-headline text-3xl md:text-4xl font-bold">
@@ -54,6 +55,6 @@ export async function SocialProofSection() {
           ))}
         </div>
       </div>
-    </section>
+    </AnimatedSection>
   )
 }

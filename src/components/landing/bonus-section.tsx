@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import { AnimatedSection } from '@/components/landing/animated-section';
 
 const bonusItems = [
   { title: 'Foco Absoluto', src: 'https://i.pinimg.com/736x/ac/d7/36/acd736b58dd82d1565d63d677b02bc97.jpg', hint: 'absolute focus' },
@@ -11,7 +12,7 @@ export function BonusSection() {
   const duplicatedBonusItems = [...bonusItems, ...bonusItems, ...bonusItems, ...bonusItems];
   
   return (
-    <section id="bonus" className="py-12 md:py-24 bg-card/50">
+    <AnimatedSection id="bonus" className="py-12 md:py-24 bg-card/50">
       <div className="container mx-auto px-4 md:px-6">
         <div className="text-center mb-12">
           <h2 className="font-headline text-3xl md:text-4xl font-bold">
@@ -42,6 +43,6 @@ export function BonusSection() {
           ))}
         </ul>
       </div>
-    </section>
+    </AnimatedSection>
   );
 }

@@ -1,12 +1,13 @@
 import { Button } from '@/components/ui/button'
 import { Badge } from '@/components/ui/badge'
 import Image from 'next/image'
+import { AnimatedSection } from '@/components/landing/animated-section'
 
 export function CtaSection() {
   const ctaBgUrl = "https://whfdrrdozhyavyflgaxo.supabase.co/storage/v1/object/public/img2/Whisk_165221341c2c226a2a24fc6498a404f5dr.jpeg";
 
   return (
-    <section id="cta" className="relative py-20 md:py-32 overflow-hidden">
+    <AnimatedSection id="cta" className="relative py-20 md:py-32 overflow-hidden">
        <div className="absolute inset-0 z-0">
         <Image
           src={ctaBgUrl}
@@ -42,6 +43,6 @@ export function CtaSection() {
           <Badge variant="secondary" className="bg-transparent text-muted-foreground">Vagas limitadas nesta condição especial</Badge>
         </div>
       </div>
-    </section>
+    </AnimatedSection>
   )
 }

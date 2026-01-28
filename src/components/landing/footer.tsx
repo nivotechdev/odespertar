@@ -1,10 +1,11 @@
 import { Logo } from '@/components/landing/logo'
 import { ShieldCheck, Lock, Award, Mail, Instagram } from 'lucide-react'
+import { AnimatedSection } from '@/components/landing/animated-section'
 
 export function Footer() {
   const currentYear = new Date().getFullYear()
   return (
-    <footer className="py-12 px-4 md:px-6 bg-card/50 border-t border-border text-sm text-muted-foreground">
+    <AnimatedSection as="footer" className="py-12 px-4 md:px-6 bg-card/50 border-t border-border text-sm text-muted-foreground">
       <div className="container mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 text-center md:text-left">
           
@@ -71,6 +72,6 @@ export function Footer() {
           <p>© {currentYear} O Despertar. Todos os direitos reservados.</p>
         </div>
       </div>
-    </footer>
+    </AnimatedSection>
   )
 }

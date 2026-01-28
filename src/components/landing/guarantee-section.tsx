@@ -1,8 +1,9 @@
 import Image from 'next/image'
+import { AnimatedSection } from '@/components/landing/animated-section'
 
 export function GuaranteeSection() {
   return (
-    <section id="guarantee" className="py-12 md:py-24 bg-card/50">
+    <AnimatedSection id="guarantee" className="py-12 md:py-24 bg-card/50">
       <div className="container mx-auto px-4 md:px-6">
         <div className="max-w-4xl mx-auto flex flex-col md:flex-row items-center gap-8 text-center md:text-left">
           <div className="flex-shrink-0">
@@ -25,6 +26,6 @@ export function GuaranteeSection() {
           </div>
         </div>
       </div>
-    </section>
+    </AnimatedSection>
   )
 }

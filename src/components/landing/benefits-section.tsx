@@ -1,6 +1,7 @@
 import { Card, CardHeader, CardTitle, CardDescription } from '@/components/ui/card'
 import { ShieldCheck, Gem, BrainCircuit } from 'lucide-react'
 import type { LucideIcon } from 'lucide-react'
+import { AnimatedSection } from '@/components/landing/animated-section'
 
 type Benefit = {
   icon: LucideIcon
@@ -28,7 +29,7 @@ const benefits: Benefit[] = [
 
 export function BenefitsSection() {
   return (
-    <section id="benefits" className="py-12 md:py-24 bg-background">
+    <AnimatedSection id="benefits" className="py-12 md:py-24 bg-background">
       <div className="container mx-auto px-4 md:px-6">
         <div className="text-center mb-12">
           <h2 className="font-headline text-3xl md:text-4xl font-bold">
@@ -52,6 +53,6 @@ export function BenefitsSection() {
           ))}
         </div>
       </div>
-    </section>
+    </AnimatedSection>
   )
 }
