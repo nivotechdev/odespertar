@@ -22,7 +22,7 @@ export function Footer() {
                 </li>
                 <li>
                   <a href="https://instagram.com/base_mental_?igsh=ajN6MmNwZzB5NTJl&utm_source=qr" target="_blank" rel="noopener noreferrer" className="flex items-center justify-center md:justify-start gap-2 hover:text-primary transition-colors">
-                    <Instagram className="w-4 h-4"/> <span>@o.despertar</span>
+                    <Instagram className="w-4 h-4"/> <span>@base_mental_</span>
                   </a>
                 </li>
               </ul>
