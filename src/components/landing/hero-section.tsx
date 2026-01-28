@@ -10,8 +10,10 @@ export function HeroSection() {
   const [showButton, setShowButton] = useState(false);
   const [isPlaying, setIsPlaying] = useState(false);
 
-  // The Canva embed URL.
-  const videoUrl = "https://www.canva.com/design/DAG_q5s9a88/rWTmL0G4NApCHzhkVi0VSA/view?embed";
+  // Convert Canva watch URL to a proper embed URL that can be autoplayed.
+  const watchUrl = "https://www.canva.com/design/DAG_q5s9a88/rWTmL0G4NApCHzhkVi0VSA/watch";
+  const embedUrl = watchUrl.replace("/watch", "/view") + "?embed";
+
   // Using the hero background as a placeholder thumbnail since we can't get one from Canva.
   const thumbnailUrl = "https://whfdrrdozhyavyflgaxo.supabase.co/storage/v1/object/public/img2/Whisk_165221341c2c226a2a24fc6498a404f5dr.jpeg";
 
@@ -57,7 +59,7 @@ export function HeroSection() {
           <div className="relative aspect-video rounded-xl overflow-hidden shadow-2xl shadow-primary/10 border border-border group">
             {isPlaying ? (
               <iframe
-                src={`${videoUrl}&autoplay=1`}
+                src={`${embedUrl}&autoplay=1`}
                 title="Vídeo de Apresentação"
                 className="absolute top-0 left-0 w-full h-full"
                 allow="autoplay; fullscreen; picture-in-picture"
