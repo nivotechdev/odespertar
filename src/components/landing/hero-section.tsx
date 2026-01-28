@@ -12,6 +12,7 @@ export function HeroSection() {
 
   // The Google Drive embed URL. Note: The video must be publicly shared.
   const videoUrl = "https://drive.google.com/file/d/1dQFlNUrqW5Iqh3uc5XQtYz0VCVGPMhVO/preview";
+  const thumbnailUrl = "https://drive.google.com/thumbnail?id=1dQFlNUrqW5Iqh3uc5XQtYz0VCVGPMhVO";
 
 
   useEffect(() => {
@@ -63,6 +64,12 @@ export function HeroSection() {
               ></iframe>
             ) : (
               <button className="relative w-full h-full cursor-pointer" onClick={() => setIsPlaying(true)}>
+                <Image
+                  src={thumbnailUrl}
+                  alt="Thumbnail do vídeo"
+                  fill
+                  className="object-cover"
+                />
                 <div className="absolute inset-0 bg-black/40 group-hover:bg-black/30 transition-colors duration-300 flex items-center justify-center">
                   <PlayCircle className="w-20 h-20 text-primary/80 group-hover:text-primary transition-all duration-300 group-hover:scale-110" />
                 </div>
