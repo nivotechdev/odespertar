@@ -9,9 +9,10 @@ import Image from 'next/image'
 export function HeroSection() {
   const [showButton, setShowButton] = useState(false);
 
-  // Convert Canva watch URL to a proper embed URL that can be autoplayed.
-  const watchUrl = "https://www.canva.com/design/DAG_q5s9a88/rWTmL0G4NApCHzhkVi0VSA/watch";
-  const embedUrl = watchUrl.replace("/watch", "/view") + "?embed";
+  const reelUrl = "https://www.facebook.com/reel/25567873256227375";
+  // Facebook's embedded player requires the URL to be encoded.
+  // We add autoplay=true and mute=1 to try and play automatically, though browsers might block it.
+  const embedUrl = `https://www.facebook.com/plugins/video.php?href=${encodeURIComponent(reelUrl)}&show_text=false&autoplay=true&mute=1`;
 
 
   useEffect(() => {
@@ -52,12 +53,12 @@ export function HeroSection() {
         </p>
 
         <div className="mt-8 max-w-4xl mx-auto w-full">
-          <div className="relative aspect-video rounded-xl overflow-hidden shadow-2xl shadow-primary/10 border border-border group mb-4">
+          <div className="relative aspect-video rounded-xl overflow-hidden shadow-2xl shadow-primary/10 border border-border group mb-6">
               <iframe
-                src={`${embedUrl}&autoplay=1&ui=slim`}
+                src={embedUrl}
                 title="Vídeo de Apresentação"
                 className="absolute top-0 left-0 w-full h-full"
-                allow="autoplay; fullscreen; picture-in-picture"
+                allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
                 allowFullScreen
               ></iframe>
           </div>
