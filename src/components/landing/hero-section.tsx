@@ -10,9 +10,8 @@ export function HeroSection() {
   const [showButton, setShowButton] = useState(false);
   const [isPlaying, setIsPlaying] = useState(false);
 
-  const videoId = 'geLAN6y58KU';
-  const videoUrl = `https://www.youtube.com/embed/${videoId}`;
-  const videoThumbnailUrl = `https://img.youtube.com/vi/${videoId}/maxresdefault.jpg`;
+  // The Google Drive embed URL. Note: The video must be publicly shared.
+  const videoUrl = "https://drive.google.com/file/d/1dQFlNUrqW5Iqh3uc5XQtYz0VCVGPMhVO/preview";
 
 
   useEffect(() => {
@@ -56,7 +55,7 @@ export function HeroSection() {
           <div className="relative aspect-video rounded-xl overflow-hidden shadow-2xl shadow-primary/10 border border-border group">
             {isPlaying ? (
               <iframe
-                src={`${videoUrl}?autoplay=1&rel=0`}
+                src={videoUrl}
                 title="Vídeo de Apresentação"
                 className="absolute top-0 left-0 w-full h-full"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
@@ -64,12 +63,6 @@ export function HeroSection() {
               ></iframe>
             ) : (
               <button className="relative w-full h-full cursor-pointer" onClick={() => setIsPlaying(true)}>
-                <Image
-                  src={videoThumbnailUrl}
-                  alt="Apresentação do produto O Despertar"
-                  fill
-                  className="object-cover transition-transform duration-500 group-hover:scale-105"
-                />
                 <div className="absolute inset-0 bg-black/40 group-hover:bg-black/30 transition-colors duration-300 flex items-center justify-center">
                   <PlayCircle className="w-20 h-20 text-primary/80 group-hover:text-primary transition-all duration-300 group-hover:scale-110" />
                 </div>
