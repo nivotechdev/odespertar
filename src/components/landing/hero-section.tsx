@@ -3,13 +3,14 @@
 import { useState, useEffect } from 'react'
 import { Button } from '@/components/ui/button'
 import { Badge } from '@/components/ui/badge'
-import { ShieldCheck, Zap, Gem } from 'lucide-react'
+import { ShieldCheck, Zap, Gem, PlayCircle } from 'lucide-react'
 import Image from 'next/image'
 
 export function HeroSection() {
   const [showButton, setShowButton] = useState(false);
+  const [videoPlaying, setVideoPlaying] = useState(false);
 
-  // The Canva embed URL. autoplay=1 attempts to play automatically.
+  const thumbnailUrl = "https://i.pinimg.com/1200x/61/26/56/612656223f644608908503c280b88015.jpg";
   const embedUrl = "https://www.canva.com/design/DAG_q5s9a88/rWTmL0G4NApCHzhkVi0VSA/view?embed&autoplay=1";
 
 
@@ -51,7 +52,8 @@ export function HeroSection() {
         </p>
 
         <div className="mt-8 max-w-4xl mx-auto w-full">
-          <div className="relative aspect-video rounded-xl overflow-hidden shadow-2xl shadow-primary/10 border border-border group mb-6 pb-16">
+        <div className={`relative aspect-video rounded-xl overflow-hidden shadow-2xl shadow-primary/10 border border-border group mb-6 ${videoPlaying ? 'pb-16' : ''}`}>
+            {videoPlaying ? (
               <iframe
                 src={embedUrl}
                 title="Vídeo de Apresentação"
@@ -59,6 +61,19 @@ export function HeroSection() {
                 allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
                 allowFullScreen
               ></iframe>
+            ) : (
+              <div className="relative w-full h-full cursor-pointer" onClick={() => setVideoPlaying(true)}>
+                <Image
+                  src={thumbnailUrl}
+                  alt="Thumbnail do vídeo"
+                  fill
+                  className="object-cover"
+                />
+                <div className="absolute inset-0 bg-black/30 flex items-center justify-center">
+                  <PlayCircle className="w-20 h-20 text-white/80 transition-transform group-hover:scale-110" />
+                </div>
+              </div>
+            )}
           </div>
           <p className="mt-2 text-center text-sm text-muted-foreground">
             Assista ao vídeo para entender como 'O Despertar' pode transformar sua vida.
