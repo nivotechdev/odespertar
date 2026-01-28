@@ -10,9 +10,10 @@ export function HeroSection() {
   const [showButton, setShowButton] = useState(false);
   const [isPlaying, setIsPlaying] = useState(false);
 
-  // The Google Drive embed URL. Note: The video must be publicly shared.
-  const videoUrl = "https://drive.google.com/file/d/1dQFlNUrqW5Iqh3uc5XQtYz0VCVGPMhVO/preview";
-  const thumbnailUrl = "https://drive.google.com/thumbnail?id=1dQFlNUrqW5Iqh3uc5XQtYz0VCVGPMhVO";
+  // The Canva embed URL.
+  const videoUrl = "https://www.canva.com/design/DAG_q5s9a88/rWTmL0G4NApCHzhkVi0VSA/view?embed";
+  // Using the hero background as a placeholder thumbnail since we can't get one from Canva.
+  const thumbnailUrl = "https://whfdrrdozhyavyflgaxo.supabase.co/storage/v1/object/public/img2/Whisk_165221341c2c226a2a24fc6498a404f5dr.jpeg";
 
 
   useEffect(() => {
@@ -56,10 +57,10 @@ export function HeroSection() {
           <div className="relative aspect-video rounded-xl overflow-hidden shadow-2xl shadow-primary/10 border border-border group">
             {isPlaying ? (
               <iframe
-                src={`${videoUrl}?autoplay=1`}
+                src={`${videoUrl}&autoplay=1`}
                 title="Vídeo de Apresentação"
                 className="absolute top-0 left-0 w-full h-full"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allow="autoplay; fullscreen; picture-in-picture"
                 allowFullScreen
               ></iframe>
             ) : (
