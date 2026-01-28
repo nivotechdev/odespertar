@@ -52,16 +52,16 @@ export function HeroSection() {
         </p>
 
         <div className="mt-8 max-w-4xl mx-auto w-full">
-          <div className="relative aspect-video rounded-xl overflow-hidden shadow-2xl shadow-primary/10 border border-border group">
+          <div className="relative aspect-video rounded-xl overflow-hidden shadow-2xl shadow-primary/10 border border-border group mb-4">
               <iframe
-                src={`${embedUrl}&autoplay=1`}
+                src={`${embedUrl}&autoplay=1&ui=slim`}
                 title="Vídeo de Apresentação"
                 className="absolute top-0 left-0 w-full h-full"
                 allow="autoplay; fullscreen; picture-in-picture"
                 allowFullScreen
               ></iframe>
           </div>
-          <p className="mt-6 text-center text-sm text-muted-foreground">
+          <p className="mt-2 text-center text-sm text-muted-foreground">
             Assista ao vídeo para entender como 'O Despertar' pode transformar sua vida.
           </p>
         </div>
