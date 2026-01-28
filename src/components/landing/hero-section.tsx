@@ -56,7 +56,7 @@ export function HeroSection() {
           <div className="relative aspect-video rounded-xl overflow-hidden shadow-2xl shadow-primary/10 border border-border group">
             {isPlaying ? (
               <iframe
-                src={videoUrl}
+                src={`${videoUrl}?autoplay=1`}
                 title="Vídeo de Apresentação"
                 className="absolute top-0 left-0 w-full h-full"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
