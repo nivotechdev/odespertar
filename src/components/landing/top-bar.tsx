@@ -3,7 +3,7 @@
 import { useState, useEffect } from 'react'
 
 export function TopBar() {
-  const [timeLeft, setTimeLeft] = useState(120); // 2 minutes in seconds
+  const [timeLeft, setTimeLeft] = useState(180); // 3 minutes in seconds
   const [showCarousel, setShowCarousel] = useState(false);
 
   useEffect(() => {

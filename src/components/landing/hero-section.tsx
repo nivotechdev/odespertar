@@ -17,7 +17,7 @@ export function HeroSection() {
   useEffect(() => {
     const timer = setTimeout(() => {
       setShowButton(true);
-    }, 120000); // 2 minutes
+    }, 180000); // 3 minutes
 
     return () => clearTimeout(timer);
   }, []);
