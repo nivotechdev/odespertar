@@ -27,11 +27,14 @@ export function CtaSection() {
           Não adie mais a vida que você merece. Aproveite a oferta especial e dê o primeiro passo para despertar seu verdadeiro potencial.
         </p>
 
-        <div className="mt-8 mb-6 text-2xl md:text-3xl font-bold">
-          <span className="text-muted-foreground">de </span>
-          <span className="text-red-500 line-through">R$147,90</span>
-          <span className="text-muted-foreground"> por apenas </span>
-          <span className="text-primary">R$19,90</span>
+        <div className="mt-8 mb-6">
+          <div className="text-2xl md:text-3xl font-bold">
+            <span className="text-muted-foreground">de </span>
+            <span className="text-red-500 line-through">R$147,90</span>
+            <span className="text-muted-foreground"> por apenas </span>
+            <span className="text-primary">R$19,90</span>
+          </div>
+          <p className="mt-1 text-lg text-muted-foreground">ou 4x de 5,42</p>
         </div>
         
         <div className="flex justify-center">
