@@ -1,26 +1,17 @@
 "use client"
 
-import { useState, useEffect } from 'react'
+import { useState } from 'react'
 import { Button } from '@/components/ui/button'
 import { Badge } from '@/components/ui/badge'
 import { ShieldCheck, Zap, Gem, PlayCircle } from 'lucide-react'
 import Image from 'next/image'
 
 export function HeroSection() {
-  const [showButton, setShowButton] = useState(false);
   const [videoPlaying, setVideoPlaying] = useState(false);
 
   const thumbnailUrl = "https://i.pinimg.com/1200x/61/26/56/612656223f644608908503c280b88015.jpg";
   const embedUrl = "https://www.canva.com/design/DAG_q5s9a88/rWTmL0G4NApCHzhkVi0VSA/view?embed&autoplay=1";
 
-
-  useEffect(() => {
-    const timer = setTimeout(() => {
-      setShowButton(true);
-    }, 180000); // 3 minutes
-
-    return () => clearTimeout(timer);
-  }, []);
 
   const heroBgUrl = "https://whfdrrdozhyavyflgaxo.supabase.co/storage/v1/object/public/img2/Whisk_165221341c2c226a2a24fc6498a404f5dr.jpeg";
 
@@ -80,21 +71,14 @@ export function HeroSection() {
           </p>
         </div>
 
-        {showButton && (
-          <div className="mt-8">
-            <div className="mb-6 text-2xl md:text-3xl font-bold">
-              <span className="text-muted-foreground">de </span>
-              <span className="text-red-500 line-through">R$147,90</span>
-              <span className="text-muted-foreground"> por apenas </span>
-              <span className="text-primary">R$19,90</span>
-            </div>
+        <div className="mt-8">
             <div className="flex justify-center">
               <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground font-bold text-lg px-8 py-6 rounded-full shadow-lg shadow-primary/20 transition-transform transform hover:scale-105" asChild>
-                <a href="https://pay.kiwify.com.br/hPxzinR">GARANTIR MEU ACESSO AGORA</a>
+                <a href="#cta">GARANTIR MEU ACESSO AGORA</a>
               </Button>
             </div>
-          </div>
-        )}
+        </div>
+        
         <div className="mt-8 flex flex-col md:flex-row items-center justify-center gap-6 md:gap-8 text-muted-foreground">
           <div className="flex items-center gap-2">
             <ShieldCheck className="w-5 h-5 text-primary" />
