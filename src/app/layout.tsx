@@ -6,6 +6,9 @@ import { Toaster } from "@/components/ui/toaster";
 export const metadata: Metadata = {
   title: 'O Despertar - Assuma o controle da sua evolução',
   description: 'Descubra o método passo a passo para construir uma vida com mais disciplina, propósito e autoconfiança.',
+  icons: {
+    icon: 'https://fcukvizlaiabepwsjfjo.supabase.co/storage/v1/object/public/odespertar/Imagem/Design%20sem%20nome%20(9).png',
+  },
 };
 
 export default function RootLayout({
