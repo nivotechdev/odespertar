@@ -32,7 +32,6 @@ export function HeroSection() {
           priority
         />
         <div className="absolute inset-0 bg-background/70" />
-        <div className="absolute inset-0 bg-hero-glow bg-no-repeat bg-top" />
       </div>
 
       <div className="container mx-auto px-4 md:px-6 relative z-10 flex flex-col items-center">
@@ -46,17 +45,6 @@ export function HeroSection() {
         <p className="mt-6 max-w-3xl mx-auto text-lg md:text-xl text-muted-foreground">
           Veja a maneira para construir uma vida com mais disciplina, propósito e autoconfiança.
         </p>
-
-        <div className="my-8">
-          <Image
-            src="https://fcukvizlaiabepwsjfjo.supabase.co/storage/v1/object/public/odespertar/Imagem/Design%20sem%20nome%20(11).png"
-            alt="Mockup do produto O Despertar"
-            width={500}
-            height={500}
-            className="max-w-full h-auto"
-            data-ai-hint="product mockup"
-          />
-        </div>
 
         <div className={cn('transition-opacity duration-1000', showButton ? 'opacity-100' : 'opacity-0 h-0 overflow-hidden')}>
           <div className="mt-8">
