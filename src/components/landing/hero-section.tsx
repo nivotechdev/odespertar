@@ -27,9 +27,9 @@ export function HeroSection() {
 
       <div className="container mx-auto px-4 md:px-6 relative z-10 flex flex-col items-center flex-grow">
         <div className="flex-shrink-0">
-          <h1 className="font-headline text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight text-foreground pt-0">
+          <h1 className="font-headline text-3xl md:text-5xl lg:text-6xl font-bold tracking-tight text-foreground pt-0">
             como sair do automatico em 10 dias
-            <span className="block text-primary text-2xl md:text-3xl lg:text-4xl mt-2">mesmo que você não tenha controle da sua vida</span>
+            <span className="block text-primary text-xl md:text-3xl lg:text-4xl mt-2">mesmo que você não tenha controle da sua vida</span>
           </h1>
         </div>
 
