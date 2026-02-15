@@ -12,7 +12,7 @@ export function HeroSection() {
   const heroBgUrl = "https://fcukvizlaiabepwsjfjo.supabase.co/storage/v1/object/public/odespertar/Imagem/Design%20sem%20nome%20(13).png";
 
   return (
-    <section className="relative pt-32 pb-28 md:pt-48 md:pb-40 text-center overflow-hidden">
+    <section className="relative pt-28 pb-28 md:pt-40 md:pb-40 text-center overflow-hidden">
       <div className="absolute inset-0 z-0">
         <Image
           src={heroBgUrl}
@@ -26,15 +26,17 @@ export function HeroSection() {
       </div>
 
       <div className="container mx-auto px-4 md:px-6 relative z-10 flex flex-col items-center">
-        <h1 className="font-headline text-4xl md:text-6xl lg:text-7xl font-bold tracking-tight text-foreground">
-          como sair do automatico em 10 dias
-          <span className="block text-primary text-2xl md:text-4xl lg:text-5xl mt-2">mesmo que você não tenha controle da sua vida</span>
-        </h1>
-        <p className="mt-6 max-w-3xl mx-auto text-lg md:text-xl text-muted-foreground">
-          Veja a maneira para construir uma vida com mais disciplina, propósito e autoconfiança.
-        </p>
+        <div className="mb-12">
+          <h1 className="font-headline text-4xl md:text-6xl lg:text-7xl font-bold tracking-tight text-foreground pt-10">
+            como sair do automatico em 10 dias
+            <span className="block text-primary text-2xl md:text-4xl lg:text-5xl mt-2">mesmo que você não tenha controle da sua vida</span>
+          </h1>
+          <p className="mt-6 max-w-3xl mx-auto text-lg md:text-xl text-muted-foreground">
+            Veja a maneira para construir uma vida com mais disciplina, propósito e autoconfiança.
+          </p>
+        </div>
 
-        <div className={cn('transition-opacity duration-1000 mt-8', showButton ? 'opacity-100' : 'opacity-0 h-0 overflow-hidden')}>
+        <div className={cn('transition-opacity duration-1000', showButton ? 'opacity-100' : 'opacity-0 h-0 overflow-hidden')}>
           <div className="flex justify-center">
             <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground font-bold text-lg px-8 py-6 rounded-full shadow-lg shadow-primary/20 transition-transform transform hover:scale-105" asChild>
               <a href="#cta">GARANTIR MEU ACESSO AGORA</a>
