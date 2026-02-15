@@ -13,7 +13,7 @@ export function HeroSection() {
   const heroBgUrl = "https://fcukvizlaiabepwsjfjo.supabase.co/storage/v1/object/public/odespertar/Imagem/Design%20sem%20nome%20(13).png";
 
   return (
-    <section className="relative pt-28 pb-24 md:pt-40 md:pb-32 text-center overflow-hidden">
+    <section className="relative pt-32 pb-28 md:pt-48 md:pb-40 text-center overflow-hidden">
       <div className="absolute inset-0 z-0">
         <Image
           src={heroBgUrl}
