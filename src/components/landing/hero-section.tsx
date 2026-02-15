@@ -12,7 +12,7 @@ export function HeroSection() {
   const heroBgUrl = "https://fcukvizlaiabepwsjfjo.supabase.co/storage/v1/object/public/odespertar/Imagem/Design%20sem%20nome%20(13).png";
 
   return (
-    <section className="relative flex flex-col justify-center pt-24 pb-10 md:pt-32 md:pb-12 text-center overflow-hidden" style={{minHeight: '90vh'}}>
+    <section className="relative flex flex-col justify-center pt-24 pb-12 md:pt-32 text-center overflow-hidden" style={{minHeight: '90vh'}}>
       <div className="absolute inset-0 z-0">
         <Image
           src={heroBgUrl}
@@ -33,7 +33,7 @@ export function HeroSection() {
           </h1>
         </div>
 
-        <div className="flex-shrink-0 mt-auto">
+        <div className="flex-shrink-0 mt-auto pb-10">
             <p className="mt-6 max-w-3xl mx-auto text-lg md:text-xl text-muted-foreground mb-8">
               Veja a maneira para construir uma vida com mais disciplina, propósito e autoconfiança.
             </p>
@@ -45,7 +45,7 @@ export function HeroSection() {
               </div>
             </div>
             
-            <div className="mt-8 flex flex-col md:flex-row items-center justify-center gap-6 md:gap-8 text-muted-foreground">
+            <div className="mt-8 flex flex-wrap items-center justify-center gap-6 md:gap-8 text-muted-foreground">
               <div className="flex items-center gap-2">
                 <ShieldCheck className="w-5 h-5 text-primary" />
                 <span className="text-sm font-medium">Compra segura</span>
