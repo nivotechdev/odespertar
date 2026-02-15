@@ -33,7 +33,7 @@ export function HeroSection() {
           </h1>
         </div>
 
-        <div className="flex-shrink-0 mt-auto pb-10">
+        <div className="flex-shrink-0 mt-auto pb-16">
             <p className="mt-6 max-w-3xl mx-auto text-lg md:text-xl text-muted-foreground mb-8">
               Veja a maneira para construir uma vida com mais disciplina, propósito e autoconfiança.
             </p>
