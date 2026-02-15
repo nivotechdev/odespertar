@@ -31,12 +31,12 @@ export function HeroSection() {
             como sair do automatico em 10 dias
             <span className="block text-primary text-2xl md:text-3xl lg:text-4xl mt-2">mesmo que você não tenha controle da sua vida</span>
           </h1>
-          <p className="mt-6 max-w-3xl mx-auto text-lg md:text-xl text-muted-foreground">
-            Veja a maneira para construir uma vida com mais disciplina, propósito e autoconfiança.
-          </p>
         </div>
 
         <div className="flex-shrink-0 mt-auto">
+            <p className="mt-6 max-w-3xl mx-auto text-lg md:text-xl text-muted-foreground mb-8">
+              Veja a maneira para construir uma vida com mais disciplina, propósito e autoconfiança.
+            </p>
             <div className={cn('transition-opacity duration-1000', showButton ? 'opacity-100' : 'opacity-0 h-0 overflow-hidden')}>
               <div className="flex justify-center">
                 <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground font-bold text-lg px-8 py-6 rounded-full shadow-lg shadow-primary/20 transition-transform transform hover:scale-105" asChild>
