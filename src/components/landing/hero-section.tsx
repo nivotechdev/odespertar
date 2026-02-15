@@ -46,23 +46,11 @@ export function HeroSection() {
           Veja a maneira para construir uma vida com mais disciplina, propósito e autoconfiança.
         </p>
 
-        <div className="my-8">
-          <Image
-            src="https://fcukvizlaiabepwsjfjo.supabase.co/storage/v1/object/public/odespertar/Imagem/Design%20sem%20nome%20(12).png"
-            alt="O Despertar Logo"
-            width={200}
-            height={200}
-            className="mx-auto"
-          />
-        </div>
-
-        <div className={cn('transition-opacity duration-1000', showButton ? 'opacity-100' : 'opacity-0 h-0 overflow-hidden')}>
-          <div className="mt-8">
-              <div className="flex justify-center">
-                <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground font-bold text-lg px-8 py-6 rounded-full shadow-lg shadow-primary/20 transition-transform transform hover:scale-105" asChild>
-                  <a href="#cta">GARANTIR MEU ACESSO AGORA</a>
-                </Button>
-              </div>
+        <div className={cn('transition-opacity duration-1000 mt-8', showButton ? 'opacity-100' : 'opacity-0 h-0 overflow-hidden')}>
+          <div className="flex justify-center">
+            <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground font-bold text-lg px-8 py-6 rounded-full shadow-lg shadow-primary/20 transition-transform transform hover:scale-105" asChild>
+              <a href="#cta">GARANTIR MEU ACESSO AGORA</a>
+            </Button>
           </div>
         </div>
         
