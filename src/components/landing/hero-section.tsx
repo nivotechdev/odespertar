@@ -2,7 +2,6 @@
 
 import { useState, useEffect } from 'react'
 import { Button } from '@/components/ui/button'
-import { Badge } from '@/components/ui/badge'
 import { ShieldCheck, Zap, Gem } from 'lucide-react'
 import Image from 'next/image'
 import { cn } from '@/lib/utils'
@@ -27,10 +26,7 @@ export function HeroSection() {
       </div>
 
       <div className="container mx-auto px-4 md:px-6 relative z-10 flex flex-col items-center">
-        <Badge variant="secondary" className="mb-4 bg-transparent text-foreground backdrop-blur-sm text-sm">
-          O que acontece quando você acorda para sua vida?
-        </Badge>
-        <h1 className="font-headline text-4xl md:text-6xl lg:text-7xl font-bold tracking-tight text-foreground">
+        <h1 className="font-headline text-4xl md:text-6xl lg:text-7xl font-bold tracking-tight text-foreground pt-12">
           como sair do automatico em 10 dias
           <span className="block text-primary text-2xl md:text-4xl lg:text-5xl mt-2">mesmo que você não tenha controle da sua vida</span>
         </h1>
