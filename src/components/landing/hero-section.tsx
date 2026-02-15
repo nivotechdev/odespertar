@@ -12,7 +12,7 @@ export function HeroSection() {
   const heroBgUrl = "https://fcukvizlaiabepwsjfjo.supabase.co/storage/v1/object/public/odespertar/Imagem/Design%20sem%20nome%20(13).png";
 
   return (
-    <section className="relative flex flex-col justify-center pt-24 pb-20 md:pt-32 md:pb-20 text-center overflow-hidden" style={{minHeight: '90vh'}}>
+    <section className="relative flex flex-col justify-center pt-24 pb-10 md:pt-32 md:pb-12 text-center overflow-hidden" style={{minHeight: '90vh'}}>
       <div className="absolute inset-0 z-0">
         <Image
           src={heroBgUrl}
