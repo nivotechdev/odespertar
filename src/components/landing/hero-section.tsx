@@ -25,7 +25,7 @@ export function HeroSection() {
         <div className="absolute inset-0 bg-background/70" />
       </div>
 
-      <div className="container mx-auto px-4 md:px-6 relative z-10 flex flex-col items-center flex-grow justify-between">
+      <div className="container mx-auto px-4 md:px-6 relative z-10 flex flex-col items-center flex-grow">
         <div className="flex-shrink-0">
           <h1 className="font-headline text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight text-foreground pt-0">
             como sair do automatico em 10 dias
@@ -36,7 +36,7 @@ export function HeroSection() {
           </p>
         </div>
 
-        <div className="flex-shrink-0">
+        <div className="flex-shrink-0 mt-auto">
             <div className={cn('transition-opacity duration-1000', showButton ? 'opacity-100' : 'opacity-0 h-0 overflow-hidden')}>
               <div className="flex justify-center">
                 <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground font-bold text-lg px-8 py-6 rounded-full shadow-lg shadow-primary/20 transition-transform transform hover:scale-105" asChild>
