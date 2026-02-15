@@ -46,6 +46,16 @@ export function HeroSection() {
           Veja a maneira para construir uma vida com mais disciplina, propósito e autoconfiança.
         </p>
 
+        <div className="my-8">
+          <Image
+            src="https://fcukvizlaiabepwsjfjo.supabase.co/storage/v1/object/public/odespertar/Imagem/Design%20sem%20nome%20(9).png"
+            alt="O Despertar Logo"
+            width={200}
+            height={200}
+            className="mx-auto"
+          />
+        </div>
+
         <div className={cn('transition-opacity duration-1000', showButton ? 'opacity-100' : 'opacity-0 h-0 overflow-hidden')}>
           <div className="mt-8">
               <div className="flex justify-center">
