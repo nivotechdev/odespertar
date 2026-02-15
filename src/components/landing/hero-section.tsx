@@ -12,7 +12,7 @@ export function HeroSection() {
   const heroBgUrl = "https://fcukvizlaiabepwsjfjo.supabase.co/storage/v1/object/public/odespertar/Imagem/Design%20sem%20nome%20(13).png";
 
   return (
-    <section className="relative flex flex-col justify-center pt-28 pb-20 md:pt-40 md:pb-20 text-center overflow-hidden" style={{minHeight: '90vh'}}>
+    <section className="relative flex flex-col justify-center pt-24 pb-20 md:pt-32 md:pb-20 text-center overflow-hidden" style={{minHeight: '90vh'}}>
       <div className="absolute inset-0 z-0">
         <Image
           src={heroBgUrl}
@@ -27,9 +27,9 @@ export function HeroSection() {
 
       <div className="container mx-auto px-4 md:px-6 relative z-10 flex flex-col items-center flex-grow justify-between">
         <div className="flex-shrink-0">
-          <h1 className="font-headline text-4xl md:text-6xl lg:text-7xl font-bold tracking-tight text-foreground pt-0">
+          <h1 className="font-headline text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight text-foreground pt-0">
             como sair do automatico em 10 dias
-            <span className="block text-primary text-2xl md:text-4xl lg:text-5xl mt-2">mesmo que você não tenha controle da sua vida</span>
+            <span className="block text-primary text-2xl md:text-3xl lg:text-4xl mt-2">mesmo que você não tenha controle da sua vida</span>
           </h1>
           <p className="mt-6 max-w-3xl mx-auto text-lg md:text-xl text-muted-foreground">
             Veja a maneira para construir uma vida com mais disciplina, propósito e autoconfiança.
