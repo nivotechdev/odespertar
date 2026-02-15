@@ -8,27 +8,19 @@ import Image from 'next/image'
 import { cn } from '@/lib/utils'
 
 export function HeroSection() {
-  const [showButton, setShowButton] = useState(false)
+  const [showButton, setShowButton] = useState(true)
 
-  useEffect(() => {
-    const timer = setTimeout(() => {
-      setShowButton(true)
-    }, 60000) // 1 minute
-
-    return () => clearTimeout(timer)
-  }, [])
-
-  const heroBgUrl = "https://whfdrrdozhyavyflgaxo.supabase.co/storage/v1/object/public/img2/Whisk_165221341c2c226a2a24fc6498a404f5dr.jpeg";
+  const heroBgUrl = "https://fcukvizlaiabepwsjfjo.supabase.co/storage/v1/object/public/odespertar/Imagem/Design%20sem%20nome%20(13).png";
 
   return (
     <section className="relative pt-28 pb-24 md:pt-40 md:pb-32 text-center overflow-hidden">
       <div className="absolute inset-0 z-0">
         <Image
           src={heroBgUrl}
-          alt="Homem de costas olhando para o horizonte montanhoso"
+          alt="Capa do produto O Despertar"
           fill
           className="object-cover"
-          data-ai-hint="man horizon mountains"
+          data-ai-hint="book cover"
           priority
         />
         <div className="absolute inset-0 bg-background/70" />
