@@ -9,7 +9,7 @@ export function GuaranteeSection() {
           <div className="flex-shrink-0">
             <div className="relative w-32 h-32 md:w-40 md:h-40">
               <Image
-                src="https://whfdrrdozhyavyflgaxo.supabase.co/storage/v1/object/public/img2/7-dias-garantia-removebg-preview.png"
+                src="https://whfdrrdozhyavyflgaxo.supabase.co/storage/v1/object/sign/Despertar/Selo7DiasGarantia.png?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV9jOWY1OGE2Ni03MDFhLTRhNDQtOWJhZC0zOGRkNmVkYTNhODAiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJEZXNwZXJ0YXIvU2VsbzdEaWFzR2FyYW50aWEucG5nIiwiaWF0IjoxNzc2MTIwMDk1LCJleHAiOjMzMzEyMTIwMDk1fQ.Btkc0cMuTXTcYgp-GMU4neCgVqi4Xorc1Zfdh7qXl18"
                 alt="Selo de garantia de 7 dias"
                 fill
                 className="object-contain"

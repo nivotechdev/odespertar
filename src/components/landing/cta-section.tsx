@@ -10,7 +10,7 @@ export function CtaSection() {
     <AnimatedSection id="cta" className="relative py-20 md:py-32 overflow-hidden">
        <div className="absolute inset-0 z-0">
         <Image
-          src={ctaBgUrl}
+          src="https://whfdrrdozhyavyflgaxo.supabase.co/storage/v1/object/sign/Despertar/FundoFinal.png?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV9jOWY1OGE2Ni03MDFhLTRhNDQtOWJhZC0zOGRkNmVkYTNhODAiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJEZXNwZXJ0YXIvRnVuZG9GaW5hbC5wbmciLCJpYXQiOjE3NzYxMjA1NDIsImV4cCI6MzMzMTIxMjA1NDJ9.PoY3YjdmJC0eCDdqgc9AW0OEwekD-TXbtF_S-DxkK-g"
           alt="Homem de costas olhando para o horizonte montanhoso"
           fill
           className="object-cover"
